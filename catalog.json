@@ -4759,12 +4759,12 @@
    "publisher": "oleksholo-svg",
    "description": "",
    "tags": [],
-   "editions": [
-    "legacy",
-    "enhanced",
-   ],
-   "filters": ["gta5rp"]
-   "preview": "previews/ayato-traur.jpg?v=2ab54401cc",
+"editions": [
+  "legacy",
+  "enhanced"
+],
+"filters": ["gta5rp"],
+"preview": "previews/ayato-traur.jpg?v=2ab54401cc",
    "video": "https://www.youtube.com/watch?v=Sghh6FEc99I",
    "audio": [],
    "variants": [
