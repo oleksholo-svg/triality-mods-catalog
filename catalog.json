@@ -1,10 +1,55 @@
 {
  "format": 1,
- "generatedAt": "2026-12-04T12:45:07.782Z",
+ "generatedAt": "2026-12-04T13:40:19.503Z",
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
  "assetBase": "https://mods.trialityfamq.com/mods/",
  "assetRoot": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/",
  "mods": [
+  {
+   "id": "2016",
+   "name": "2016",
+   "category": "redux",
+   "publisher": "oleksholo-svg",
+   "description": "",
+   "tags": [],
+   "editions": [
+    "legacy",
+    "enhanced"
+   ],
+   "preview": "previews/2016.jpg?v=d19a0f8e20",
+   "video": "https://www.youtube.com/watch?v=Nv2HR1kEJbE",
+   "audio": [],
+   "variants": [
+    {
+     "id": "version-1",
+     "name": "Обычная",
+     "isDefault": true,
+     "preview": null,
+     "video": null,
+     "audio": [],
+     "files": [
+      {
+       "target": "update/update.rpf",
+       "size": 1532566528,
+       "sha256": "3ad964683b87a0c1b8fb788ab1c5e4384232034a2d09baa741937f9caab8741e",
+       "mustExist": true,
+       "parts": [
+        {
+         "name": "3ad964683b87a0c1b8fb788a-update.rpf",
+         "size": 1532566528,
+         "sha256": "3ad964683b87a0c1b8fb788ab1c5e4384232034a2d09baa741937f9caab8741e"
+        }
+       ]
+      }
+     ],
+     "options": []
+    }
+   ],
+   "filters": [
+    "gta5rp",
+    "majestic"
+   ]
+  },
   {
    "id": "ca3sar",
    "name": "Ca3sar",
