@@ -1,10 +1,10 @@
 {
-  "version": "0.1.54",
-  "name": "TrialityMods-Setup-0.1.54.exe",
-  "size": 171406657,
-  "sha256": "b10dc0bdc7dc5c016b44ce9ca3426dfb402744e7aa63558377de01f0292c88b6",
-  "url": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/app/TrialityMods-Setup-0.1.54.exe",
-  "notes": "Ускорено восстановление зависших загрузок. Добавлен подробный журнал скорости.",
-  "date": "2026-12-04T16:24:39.325Z",
+  "version": "0.1.55",
+  "name": "TrialityMods-Setup-0.1.55.exe",
+  "size": 171404650,
+  "sha256": "9d7b02c69fe9a1a3bdb8f2e3c156cc547282e1731b45a57e54e374afea3cfa23",
+  "url": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/app/TrialityMods-Setup-0.1.55.exe",
+  "notes": "Автоматический выбор более быстрого источника скачивания: Cloudflare и GitHub с учётом zapret.",
+  "date": "2026-12-04T16:34:44.732Z",
   "kind": "setup"
 }
