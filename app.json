@@ -1,10 +1,10 @@
 {
-  "version": "0.1.52",
-  "name": "TrialityMods-Setup-0.1.52.exe",
-  "size": 171394752,
-  "sha256": "2fb73af6f3d59ad4cdcde8e03aa7ba6888d63e9c965c59b14a059befce429202",
-  "url": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/app/TrialityMods-Setup-0.1.52.exe",
-  "notes": "Новые фильтры редуксов: Все, Новые, GTA5RP и Majestic.\nЗначки серверов на карточках редуксов; новинки всегда первыми.\nНесколько версий редукса в одной карточке с выбором перед установкой.\nСкорость скачивания модов в МБ/с.\nУдалены FPS Boost и сортировки А–Я, Лёгкие, Тяжёлые из фильтров редуксов.\nУдалены разделы Твики Windows, Диагностика ПК, FPS и замер FPS на 5RP.",
-  "date": "2026-12-04T14:48:17.284Z",
+  "version": "0.1.53",
+  "name": "TrialityMods-Setup-0.1.53.exe",
+  "size": 171401015,
+  "sha256": "f5f6d9b0a760979a15c54b797820e31f00b08c69833e18645750f6c38eb9d256",
+  "url": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/app/TrialityMods-Setup-0.1.53.exe",
+  "notes": "Новый способ скачивания модов: улучшена устойчивость соединения с R2.",
+  "date": "2026-12-04T15:53:32.145Z",
   "kind": "setup"
 }
