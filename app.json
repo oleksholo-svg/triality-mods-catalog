@@ -1,10 +1,10 @@
 {
-  "version": "0.1.55",
-  "name": "TrialityMods-Setup-0.1.55.exe",
-  "size": 171404650,
-  "sha256": "9d7b02c69fe9a1a3bdb8f2e3c156cc547282e1731b45a57e54e374afea3cfa23",
-  "url": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/app/TrialityMods-Setup-0.1.55.exe",
-  "notes": "Автоматический выбор более быстрого источника скачивания: Cloudflare и GitHub с учётом zapret.",
-  "date": "2026-12-04T16:34:44.732Z",
+  "version": "0.1.56",
+  "name": "TrialityMods-Setup-0.1.56.exe",
+  "size": 171590790,
+  "sha256": "5b7244ee2c0fae674c4524385039e8724bd36f98236c5dff3bdfe9e27414ab2f",
+  "url": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/app/TrialityMods-Setup-0.1.56.exe",
+  "notes": "Зимнее оформление во всех разделах: снежный слой над окном, падающие снежинки и иней на карточках и нижней панели.\nЗимнее оформление можно отключить в настройках рядом с темами. Выбор сохраняется.\nОбновлены иконки разделов и карточки «Мастерской», упрощены шапки разделов.\nВ разделах «Звуки» и «Ганпаки» можно показать все моды или только новые.",
+  "date": "2026-12-05T12:24:54.703Z",
   "kind": "setup"
 }
