@@ -1,10 +1,10 @@
 {
-  "version": "0.1.58",
-  "name": "TrialityMods-Setup-0.1.58.exe",
-  "size": 171587050,
-  "sha256": "fecdd2147bae2d311205600a4eb732c3cfad0b5ae4bfc69af213c2e3ca86a0a6",
-  "url": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/app/TrialityMods-Setup-0.1.58.exe",
-  "notes": "Вернули прежнее сжатие текстур до 2048 пикселей в режиме «Лёгкие версии модов».\nЕсли архив не читается или сжатие завершается ошибкой, устанавливается исходный архив.\nЧтобы применить исправление к уже сжатому моду, переустановите его.",
-  "date": "2026-12-06T08:43:46.736Z",
+  "version": "0.1.59",
+  "name": "TrialityMods-Setup-0.1.59.exe",
+  "size": 178309802,
+  "sha256": "84e9eb7c1157fb018117e7ae3f6a6558c159314361350922f51adc11583a0971",
+  "url": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/app/TrialityMods-Setup-0.1.59.exe",
+  "notes": "Мастерская ганпаков: кисть различает детали карабина с общей исходной текстурой. Фото проецируется на видимую поверхность, а новая развёртка сохраняется в ганпаке. Изменения доступны в новых проектах.",
+  "date": "2026-12-07T10:05:54.509Z",
   "kind": "setup"
 }
