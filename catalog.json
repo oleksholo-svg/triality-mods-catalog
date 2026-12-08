@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generatedAt": "2026-12-04T14:14:56.074Z",
+ "generatedAt": "2026-12-08T15:01:29.182Z",
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
  "assetBase": "https://mods.trialityfamq.com/mods/",
  "assetRoot": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/",
@@ -107,6 +107,85 @@
          "name": "41c5f5b163c2d883f63c6a8f-update.rpf",
          "size": 1510826496,
          "sha256": "41c5f5b163c2d883f63c6a8f65d941b6d74535d6e9a3f4c50a8be93369ff1f2c"
+        }
+       ]
+      }
+     ],
+     "options": []
+    }
+   ],
+   "filters": [
+    "gta5rp",
+    "majestic"
+   ]
+  },
+  {
+   "id": "freestyle-rework",
+   "name": "Freestyle Rework",
+   "category": "redux",
+   "publisher": "oleksholo-svg",
+   "description": "",
+   "tags": [],
+   "editions": [
+    "legacy",
+    "enhanced"
+   ],
+   "preview": "previews/freestyle-rework.jpg?v=db3aba1681",
+   "video": "https://www.youtube.com/watch?v=rURv6kE1qt0",
+   "audio": [],
+   "variants": [
+    {
+     "id": "version-1",
+     "name": "5RP",
+     "isDefault": true,
+     "preview": null,
+     "video": null,
+     "audio": [],
+     "files": [
+      {
+       "target": "update/update.rpf",
+       "size": 3406381056,
+       "sha256": "0303aaa85ec746eae433e1af3e61a35bc093944e571a581d1ae82bcf58f411c1",
+       "mustExist": true,
+       "parts": [
+        {
+         "name": "0303aaa85ec746eae433e1af-update.rpf.p01of02",
+         "size": 2000000000,
+         "sha256": "c73f53013088214669b72acc07ac4b6e342ffe8c3e045651994ed9baf91bc844"
+        },
+        {
+         "name": "0303aaa85ec746eae433e1af-update.rpf.p02of02",
+         "size": 1406381056,
+         "sha256": "a2aaa3d58e79ad0f7b877d8797dc98ebf79bfb08f7395ed7281c8ac7f0791ff1"
+        }
+       ]
+      }
+     ],
+     "options": []
+    },
+    {
+     "id": "version-2",
+     "name": "MAJESTIC",
+     "isDefault": false,
+     "preview": null,
+     "video": null,
+     "audio": [],
+     "files": [
+      {
+       "target": "update/update.rpf",
+       "size": 2731687936,
+       "sha256": "5b609d3a076b504cce7409b6e8dd90a68ce079fd7c4f5adea8bd05711a7b7382",
+       "mustExist": true,
+       "parts": [
+        {
+         "name": "5b609d3a076b504cce7409b6-update.rpf.p01of02",
+         "size": 2000000000,
+         "sha256": "cd4aa70eac87d7f131b0638f40227adf71005745f10ec32da34e2e341d3b2268"
+        },
+        {
+         "name": "5b609d3a076b504cce7409b6-update.rpf.p02of02",
+         "size": 731687936,
+         "sha256": "ebbc3afa13822a48397b369842938f85a67dabd01d9d646c2802fbea3a030844"
         }
        ]
       }
