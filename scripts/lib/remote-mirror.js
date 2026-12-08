@@ -33,8 +33,9 @@ async function copyOnGitHub({ gh, repo, branch, assetBase, parts, log, wait = sl
   log(`   GitHub копирует файлы из R2 на сервере: ${url}`);
   const deadline = Date.now() + 60 * 60 * 1000;
   while (Date.now() < deadline) {
-    const state = await gh.api('GET', runPath);
-    if (state.status === 'completed') {
+    // Новый запуск не сразу появляется в API после dispatch.
+    const state = await gh.tryApi('GET', runPath);
+    if (state?.status === 'completed') {
       if (state.conclusion === 'success') return;
       throw new Error(`Серверная копия GitHub завершилась с ошибкой (${state.conclusion}): ${url}`);
     }
