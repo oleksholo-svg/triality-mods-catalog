@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generatedAt": "2026-12-08T15:01:29.182Z",
+ "generatedAt": "2026-12-08T16:13:07.317Z",
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
  "assetBase": "https://mods.trialityfamq.com/mods/",
  "assetRoot": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/",
@@ -48,6 +48,74 @@
    "filters": [
     "gta5rp",
     "majestic"
+   ]
+  },
+  {
+   "id": "angel-vzp",
+   "name": "Angel VZP",
+   "category": "redux",
+   "publisher": "oleksholo-svg",
+   "description": "",
+   "tags": [],
+   "editions": [
+    "legacy",
+    "enhanced"
+   ],
+   "preview": "previews/angel-vzp.jpg?v=5f718de917",
+   "video": "https://www.youtube.com/watch?v=dNbxK9ZHXQQ",
+   "audio": [],
+   "variants": [
+    {
+     "id": "version-1",
+     "name": "С эффектами",
+     "isDefault": true,
+     "preview": null,
+     "video": null,
+     "audio": [],
+     "files": [
+      {
+       "target": "update/update.rpf",
+       "size": 1794285568,
+       "sha256": "6b7ce9a4ff470aa19ba24c9c7ab00eaa4bc9cdfccf712125dc36cef3d89145b1",
+       "mustExist": true,
+       "parts": [
+        {
+         "name": "6b7ce9a4ff470aa19ba24c9c-update.rpf",
+         "size": 1794285568,
+         "sha256": "6b7ce9a4ff470aa19ba24c9c7ab00eaa4bc9cdfccf712125dc36cef3d89145b1"
+        }
+       ]
+      }
+     ],
+     "options": []
+    },
+    {
+     "id": "version-2",
+     "name": "Без эффектов",
+     "isDefault": false,
+     "preview": null,
+     "video": null,
+     "audio": [],
+     "files": [
+      {
+       "target": "update/update.rpf",
+       "size": 1794285568,
+       "sha256": "6b7ce9a4ff470aa19ba24c9c7ab00eaa4bc9cdfccf712125dc36cef3d89145b1",
+       "mustExist": true,
+       "parts": [
+        {
+         "name": "6b7ce9a4ff470aa19ba24c9c-update.rpf",
+         "size": 1794285568,
+         "sha256": "6b7ce9a4ff470aa19ba24c9c7ab00eaa4bc9cdfccf712125dc36cef3d89145b1"
+        }
+       ]
+      }
+     ],
+     "options": []
+    }
+   ],
+   "filters": [
+    "gta5rp"
    ]
   },
   {
