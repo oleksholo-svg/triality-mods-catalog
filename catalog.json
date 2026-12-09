@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generatedAt": "2026-12-08T16:13:07.317Z",
+ "generatedAt": "2026-12-09T15:38:16.107Z",
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
  "assetBase": "https://mods.trialityfamq.com/mods/",
  "assetRoot": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/",
@@ -264,6 +264,122 @@
    "filters": [
     "gta5rp",
     "majestic"
+   ]
+  },
+  {
+   "id": "struggle-v1",
+   "name": "Struggle V1",
+   "category": "redux",
+   "publisher": "oleksholo-svg",
+   "description": "",
+   "tags": [],
+   "editions": [
+    "legacy",
+    "enhanced"
+   ],
+   "preview": "previews/struggle-v1.jpg?v=2f45b80e1c",
+   "video": "https://www.youtube.com/watch?v=YvBlglT0rsA",
+   "audio": [],
+   "variants": [
+    {
+     "id": "version-1",
+     "name": "Без эффектов, с трассерами",
+     "isDefault": true,
+     "preview": null,
+     "video": null,
+     "audio": [],
+     "files": [
+      {
+       "target": "update/update.rpf",
+       "size": 1567222784,
+       "sha256": "45b01531d62c1d659503fa7221f43b42547362c48a14772e40b4c4b95834c394",
+       "mustExist": true,
+       "parts": [
+        {
+         "name": "45b01531d62c1d659503fa72-update.rpf",
+         "size": 1567222784,
+         "sha256": "45b01531d62c1d659503fa7221f43b42547362c48a14772e40b4c4b95834c394"
+        }
+       ]
+      }
+     ],
+     "options": []
+    },
+    {
+     "id": "version-2",
+     "name": "Без эффектов, без трассеров",
+     "isDefault": false,
+     "preview": null,
+     "video": null,
+     "audio": [],
+     "files": [
+      {
+       "target": "update/update.rpf",
+       "size": 1567222784,
+       "sha256": "04c69a6ef5b102b20a62dba7c4b64c53114bb11f66cddbddc25f21d99d212cdd",
+       "mustExist": true,
+       "parts": [
+        {
+         "name": "04c69a6ef5b102b20a62dba7-update.rpf",
+         "size": 1567222784,
+         "sha256": "04c69a6ef5b102b20a62dba7c4b64c53114bb11f66cddbddc25f21d99d212cdd"
+        }
+       ]
+      }
+     ],
+     "options": []
+    },
+    {
+     "id": "version-3",
+     "name": "С эффектами, без трассеров",
+     "isDefault": false,
+     "preview": null,
+     "video": null,
+     "audio": [],
+     "files": [
+      {
+       "target": "update/update.rpf",
+       "size": 1567222784,
+       "sha256": "cfe1630f1a102b0142d7afa16df64aff84604698c36ec74e2056cc5c9656bea4",
+       "mustExist": true,
+       "parts": [
+        {
+         "name": "cfe1630f1a102b0142d7afa1-update.rpf",
+         "size": 1567222784,
+         "sha256": "cfe1630f1a102b0142d7afa16df64aff84604698c36ec74e2056cc5c9656bea4"
+        }
+       ]
+      }
+     ],
+     "options": []
+    },
+    {
+     "id": "version-4",
+     "name": "С эффектами, с трассерами",
+     "isDefault": false,
+     "preview": null,
+     "video": null,
+     "audio": [],
+     "files": [
+      {
+       "target": "update/update.rpf",
+       "size": 1567222784,
+       "sha256": "ac809e21192a34878dfc90b27b1494360ea29b3e5e394030f842449bbaeb907c",
+       "mustExist": true,
+       "parts": [
+        {
+         "name": "ac809e21192a34878dfc90b2-update.rpf",
+         "size": 1567222784,
+         "sha256": "ac809e21192a34878dfc90b27b1494360ea29b3e5e394030f842449bbaeb907c"
+        }
+       ]
+      }
+     ],
+     "options": []
+    }
+   ],
+   "filters": [
+    "gta5rp"
    ]
   },
   {
