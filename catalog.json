@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generatedAt": "2026-12-13T08:37:48.488Z",
+ "generatedAt": "2026-12-14T23:01:03.136Z",
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
  "assetBase": "https://mods.trialityfamq.com/mods/",
  "assetRoot": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/",
@@ -167,6 +167,119 @@
    ],
    "filters": [
     "gta5rp"
+   ]
+  },
+  {
+   "id": "bublik-dark-v2",
+   "name": "Bublik Dark V2",
+   "category": "redux",
+   "publisher": "oleksholo-svg",
+   "description": "",
+   "tags": [],
+   "editions": [
+    "legacy",
+    "enhanced"
+   ],
+   "preview": "previews/bublik-dark-v2.jpg?v=3b97c83f39",
+   "video": "https://www.youtube.com/watch?v=FUwyo5u5gsQ",
+   "audio": [],
+   "variants": [
+    {
+     "id": "version-1",
+     "name": "5RP",
+     "isDefault": true,
+     "preview": null,
+     "video": null,
+     "audio": [],
+     "files": [
+      {
+       "target": "update/update.rpf",
+       "size": 2121531392,
+       "sha256": "3186d63bc6b1bd7f1e90d8e168177bd70065233835c32130b82d96d3b61019ea",
+       "mustExist": true,
+       "parts": [
+        {
+         "name": "3186d63bc6b1bd7f1e90d8e1-update.rpf.p01of02",
+         "size": 2000000000,
+         "sha256": "ecaf2d9c37d1d3afba97c986ff3a41ae71d24f26aba625ec2247a1d696b1ff99"
+        },
+        {
+         "name": "3186d63bc6b1bd7f1e90d8e1-update.rpf.p02of02",
+         "size": 121531392,
+         "sha256": "bd3a2ecf18a752cd8a607d482859e41487a282f706db81ad69e334a2b03f15e8"
+        }
+       ],
+       "deltas": [
+        {
+         "base": {
+          "size": 2014193664,
+          "sha256": "913a335314b4c3c616397782e4175d6a3cf217219750cb9b457b4a781a73ddc0"
+         },
+         "size": 558904489,
+         "sha256": "3b9a2449e13a1ac262013af8f8be6cb06026a4950dc3a47135e21c2995897699",
+         "parts": [
+          {
+           "name": "3b9a2449e13a1ac262013af8-update.rpf.tmdelta",
+           "size": 558904489,
+           "sha256": "3b9a2449e13a1ac262013af8f8be6cb06026a4950dc3a47135e21c2995897699"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "options": []
+    },
+    {
+     "id": "version-2",
+     "name": "MAJESTIC",
+     "isDefault": false,
+     "preview": null,
+     "video": null,
+     "audio": [],
+     "files": [
+      {
+       "target": "update/update.rpf",
+       "size": 2121531392,
+       "sha256": "3186d63bc6b1bd7f1e90d8e168177bd70065233835c32130b82d96d3b61019ea",
+       "mustExist": true,
+       "parts": [
+        {
+         "name": "3186d63bc6b1bd7f1e90d8e1-update.rpf.p01of02",
+         "size": 2000000000,
+         "sha256": "ecaf2d9c37d1d3afba97c986ff3a41ae71d24f26aba625ec2247a1d696b1ff99"
+        },
+        {
+         "name": "3186d63bc6b1bd7f1e90d8e1-update.rpf.p02of02",
+         "size": 121531392,
+         "sha256": "bd3a2ecf18a752cd8a607d482859e41487a282f706db81ad69e334a2b03f15e8"
+        }
+       ],
+       "deltas": [
+        {
+         "base": {
+          "size": 2014193664,
+          "sha256": "913a335314b4c3c616397782e4175d6a3cf217219750cb9b457b4a781a73ddc0"
+         },
+         "size": 558904489,
+         "sha256": "3b9a2449e13a1ac262013af8f8be6cb06026a4950dc3a47135e21c2995897699",
+         "parts": [
+          {
+           "name": "3b9a2449e13a1ac262013af8-update.rpf.tmdelta",
+           "size": 558904489,
+           "sha256": "3b9a2449e13a1ac262013af8f8be6cb06026a4950dc3a47135e21c2995897699"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "options": []
+    }
+   ],
+   "filters": [
+    "gta5rp",
+    "majestic"
    ]
   },
   {
