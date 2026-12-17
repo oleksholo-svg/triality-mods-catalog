@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generatedAt": "2026-12-14T23:01:03.136Z",
+ "generatedAt": "2026-12-17T22:46:20.311Z",
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
  "assetBase": "https://mods.trialityfamq.com/mods/",
  "assetRoot": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/",
@@ -194,19 +194,19 @@
      "files": [
       {
        "target": "update/update.rpf",
-       "size": 2121531392,
-       "sha256": "3186d63bc6b1bd7f1e90d8e168177bd70065233835c32130b82d96d3b61019ea",
+       "size": 2183535849,
+       "sha256": "d7ede15ee8fcc83681e0ae4958423512e3555293556fe3520b2d17ea18e75dba",
        "mustExist": true,
        "parts": [
         {
-         "name": "3186d63bc6b1bd7f1e90d8e1-update.rpf.p01of02",
+         "name": "d7ede15ee8fcc83681e0ae49-update.rpf.p01of02",
          "size": 2000000000,
-         "sha256": "ecaf2d9c37d1d3afba97c986ff3a41ae71d24f26aba625ec2247a1d696b1ff99"
+         "sha256": "5807628251e6607b885c762b9d79f05060c0e4f46e6b700f38bea8a3e8edace4"
         },
         {
-         "name": "3186d63bc6b1bd7f1e90d8e1-update.rpf.p02of02",
-         "size": 121531392,
-         "sha256": "bd3a2ecf18a752cd8a607d482859e41487a282f706db81ad69e334a2b03f15e8"
+         "name": "d7ede15ee8fcc83681e0ae49-update.rpf.p02of02",
+         "size": 183535849,
+         "sha256": "983f23bb4b10e4892414de145b14cd8ddba93d0787b7d82c21f0a20e816e80c1"
         }
        ],
        "deltas": [
@@ -215,13 +215,13 @@
           "size": 2014193664,
           "sha256": "913a335314b4c3c616397782e4175d6a3cf217219750cb9b457b4a781a73ddc0"
          },
-         "size": 558904489,
-         "sha256": "3b9a2449e13a1ac262013af8f8be6cb06026a4950dc3a47135e21c2995897699",
+         "size": 646037138,
+         "sha256": "329ba5f13f5d443fb2636edbff662107df83c9d62b99212188b6abe353170660",
          "parts": [
           {
-           "name": "3b9a2449e13a1ac262013af8-update.rpf.tmdelta",
-           "size": 558904489,
-           "sha256": "3b9a2449e13a1ac262013af8f8be6cb06026a4950dc3a47135e21c2995897699"
+           "name": "329ba5f13f5d443fb2636edb-update.rpf.tmdelta",
+           "size": 646037138,
+           "sha256": "329ba5f13f5d443fb2636edbff662107df83c9d62b99212188b6abe353170660"
           }
          ]
         }
