@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generatedAt": "2026-12-18T20:44:15.591Z",
+ "generatedAt": "2026-12-18T20:51:45.180Z",
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
  "assetBase": "https://mods.trialityfamq.com/mods/",
  "assetRoot": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/",
@@ -10065,6 +10065,20 @@
           }
          ]
         }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "size": 48180995,
+         "sha256": "c672053e5d2d1c28813ce692952ff7ea289d73fa9330edd3253e0466135c2b40",
+         "parts": [
+          {
+           "name": "c672053e5d2d1c28813ce692-update.rpf.tmrpf",
+           "size": 48180995,
+           "sha256": "c672053e5d2d1c28813ce692952ff7ea289d73fa9330edd3253e0466135c2b40"
+          }
+         ]
+        }
        ]
       }
      ],
@@ -10196,6 +10210,20 @@
           }
          ]
         }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "size": 61845742,
+         "sha256": "1bb051a0046e67ebdbb231b6419e617212243e2d40ae4bccc3484027cb869e2d",
+         "parts": [
+          {
+           "name": "1bb051a0046e67ebdbb231b6-update.rpf.tmrpf",
+           "size": 61845742,
+           "sha256": "1bb051a0046e67ebdbb231b6419e617212243e2d40ae4bccc3484027cb869e2d"
+          }
+         ]
+        }
        ]
       }
      ],
@@ -10254,6 +10282,20 @@
            "name": "015d4c94419c99b8371eec3b-update.rpf.tmdelta",
            "size": 190979787,
            "sha256": "015d4c94419c99b8371eec3b063e56501fa2fc535e9af2addb8cab5ce4541e19"
+          }
+         ]
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "size": 137647380,
+         "sha256": "892f5df120b569039120085745556d501b26e7ce0a5f3802826125c20b7658b4",
+         "parts": [
+          {
+           "name": "892f5df120b5690391200857-update.rpf.tmrpf",
+           "size": 137647380,
+           "sha256": "892f5df120b569039120085745556d501b26e7ce0a5f3802826125c20b7658b4"
           }
          ]
         }
