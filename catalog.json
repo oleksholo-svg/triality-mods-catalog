@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generatedAt": "2026-12-18T19:41:03.460Z",
+ "generatedAt": "2026-12-18T19:51:51.169Z",
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
  "assetBase": "https://mods.trialityfamq.com/mods/",
  "assetRoot": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/",
@@ -484,6 +484,20 @@
            "name": "4d5071e41bb2297edb864466-update.rpf.tmdelta",
            "size": 171450471,
            "sha256": "4d5071e41bb2297edb864466afd97336d7dd6c0bfce8651ffea7a6f171c61888"
+          }
+         ]
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "size": 155721124,
+         "sha256": "2a9ced49e4de1342ffecd7ed3226334cb8a1dd0655a57e17454dfe153f70eabf",
+         "parts": [
+          {
+           "name": "2a9ced49e4de1342ffecd7ed-update.rpf.tmrpf",
+           "size": 155721124,
+           "sha256": "2a9ced49e4de1342ffecd7ed3226334cb8a1dd0655a57e17454dfe153f70eabf"
           }
          ]
         }
@@ -3700,6 +3714,20 @@
            "name": "d4cf4420faac7fa601f196fd-update.rpf.tmdelta",
            "size": 628543781,
            "sha256": "d4cf4420faac7fa601f196fd8083c173667e1bcbe840b7e390a861fd9ea6e35d"
+          }
+         ]
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "size": 558422726,
+         "sha256": "f8eef2e3fd3d2bb8284afefc586124039f089af840fc18c49664e274b613ab05",
+         "parts": [
+          {
+           "name": "f8eef2e3fd3d2bb8284afefc-update.rpf.tmrpf",
+           "size": 558422726,
+           "sha256": "f8eef2e3fd3d2bb8284afefc586124039f089af840fc18c49664e274b613ab05"
           }
          ]
         }
