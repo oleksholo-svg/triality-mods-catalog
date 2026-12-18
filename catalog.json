@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generatedAt": "2026-12-18T20:14:01.728Z",
+ "generatedAt": "2026-12-18T20:30:33.592Z",
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
  "assetBase": "https://mods.trialityfamq.com/mods/",
  "assetRoot": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/",
@@ -3948,6 +3948,20 @@
            "name": "c5004217f9a3913bcb193b41-update.rpf.tmdelta",
            "size": 606274473,
            "sha256": "c5004217f9a3913bcb193b4168c238a9b6dc2bda58dec0a8f73e7296b9357e0e"
+          }
+         ]
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "size": 549675926,
+         "sha256": "72ef4a607ad5302aea196a422254fdc4cdc36f21617f896049ebebda71e97559",
+         "parts": [
+          {
+           "name": "72ef4a607ad5302aea196a42-update.rpf.tmrpf",
+           "size": 549675926,
+           "sha256": "72ef4a607ad5302aea196a422254fdc4cdc36f21617f896049ebebda71e97559"
           }
          ]
         }
@@ -9474,6 +9488,20 @@
           }
          ]
         }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "size": 67774154,
+         "sha256": "d5334dd6a5055d4610bd86269863f2e7cb0d2d03cd09c0ab18b41ffb09696707",
+         "parts": [
+          {
+           "name": "d5334dd6a5055d4610bd8626-update.rpf.tmrpf",
+           "size": 67774154,
+           "sha256": "d5334dd6a5055d4610bd86269863f2e7cb0d2d03cd09c0ab18b41ffb09696707"
+          }
+         ]
+        }
        ]
       }
      ],
@@ -9536,6 +9564,20 @@
            "name": "f9885ef063f042be747455a2-update.rpf.tmdelta",
            "size": 218447553,
            "sha256": "f9885ef063f042be747455a22241347461b4e3341f24ec8010cf648a1dead65a"
+          }
+         ]
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "size": 182115128,
+         "sha256": "b4bd66cf71b0a7bf0541e6349d1f351c43366e5d2701d525099ec4fbb789e2ba",
+         "parts": [
+          {
+           "name": "b4bd66cf71b0a7bf0541e634-update.rpf.tmrpf",
+           "size": 182115128,
+           "sha256": "b4bd66cf71b0a7bf0541e6349d1f351c43366e5d2701d525099ec4fbb789e2ba"
           }
          ]
         }
