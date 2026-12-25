@@ -2,7 +2,7 @@
  "assetBase": "https://mods.trialityfamq.com/mods/",
  "assetRoot": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/",
  "format": 1,
- "generatedAt": "2026-12-25T04:26:49.457Z",
+ "generatedAt": "2026-12-25T04:53:10.537Z",
  "mods": [
   {
    "audio": [],
@@ -710,32 +710,32 @@
    "id": "black-deftones-240",
    "models3d": [
     {
-     "file": "9b4025f9e3e99c8dc0b88133-w_ar_carbinerifle.glb",
+     "file": "053fd279aee5eda18c16421e-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/black-deftones-240/w_ar_carbinerifle.webp?v=d254935d8c",
      "shotKind": "3d",
-     "size": 674748
+     "size": 725844
     },
     {
-     "file": "08c7dd2272fa7ad3f9403f6f-w_ar_specialcarbine.glb",
+     "file": "8a43d98425480ccfc41f5c70-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/black-deftones-240/w_ar_specialcarbine.webp?v=f021e44a3a",
      "shotKind": "3d",
-     "size": 714208
+     "size": 813584
     },
     {
-     "file": "c2a2b54495fd61c0623c76ca-w_pi_revolver.glb",
+     "file": "77d90f460f39d806f7b45e86-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/black-deftones-240/w_pi_revolver.webp?v=3e93ed0d61",
      "shotKind": "3d",
-     "size": 586592
+     "size": 677776
     },
     {
-     "file": "5eebfce0b6e7011fb739f67e-w_sb_minismg.glb",
+     "file": "054d7f77c3696300d1a3810b-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/black-deftones-240/w_sb_minismg.webp?v=87749d35e5",
      "shotKind": "3d",
-     "size": 826488
+     "size": 888564
     }
    ],
    "name": "Black Deftones 240",
@@ -837,39 +837,39 @@
    "id": "black-sandpaper-240",
    "models3d": [
     {
-     "file": "3ee129eff139c13e6e149d31-w_ar_assaultrifle.glb",
+     "file": "b646c73f493812f45437c268-w_ar_assaultrifle.glb",
      "name": "Assault Rifle",
      "shot": "shots/black-sandpaper-240/w_ar_assaultrifle.webp?v=224dba1a2b",
      "shotKind": "3d",
-     "size": 1646264
+     "size": 1681080
     },
     {
-     "file": "c80c7a12c8ef90d4c5b9585f-w_ar_carbinerifle.glb",
+     "file": "26f7c55f8e881f4e340bd0f8-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/black-sandpaper-240/w_ar_carbinerifle.webp?v=88ee1f2d7a",
      "shotKind": "3d",
-     "size": 6088980
+     "size": 6238480
     },
     {
-     "file": "3a3d9ff3fceb7cdfd1b1b350-w_ar_specialcarbine.glb",
+     "file": "c35e072742140ef6b1b49e07-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/black-sandpaper-240/w_ar_specialcarbine.webp?v=fa924679e7",
      "shotKind": "3d",
-     "size": 4049948
+     "size": 4145056
     },
     {
-     "file": "d9e0939a6aee6ed2c8d518ac-w_pi_revolver.glb",
+     "file": "dadf207d1a04f1e61e004257-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/black-sandpaper-240/w_pi_revolver.webp?v=51873eed8a",
      "shotKind": "3d",
-     "size": 1723284
+     "size": 1853084
     },
     {
-     "file": "6e760f95023e72f65c44c0dd-w_sb_minismg.glb",
+     "file": "c364633d4c86d4696d168a3a-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/black-sandpaper-240/w_sb_minismg.webp?v=5f2406ab41",
      "shotKind": "3d",
-     "size": 2429216
+     "size": 2491288
     }
    ],
    "name": "Black Sandpaper 240",
@@ -971,39 +971,39 @@
    "id": "bones-killa",
    "models3d": [
     {
-     "file": "01dfcbb450b9db1f9f614528-w_ar_carbinerifle.glb",
+     "file": "d3b5e8fe1a74586ac462b438-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/bones-killa/w_ar_carbinerifle.webp?v=ab25f8ba41",
      "shotKind": "3d",
-     "size": 710728
+     "size": 1445264
     },
     {
-     "file": "797d3901af27de0d1f4a4fed-w_ar_specialcarbine.glb",
+     "file": "3f6c0865443bb4fc7f8a2b08-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/bones-killa/w_ar_specialcarbine.webp?v=5fcef7042c",
      "shotKind": "3d",
-     "size": 772288
+     "size": 1824232
     },
     {
-     "file": "6634eff39369bd6c05cfe99b-w_pi_revolver.glb",
+     "file": "d172dedbcdbd5876c5272758-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/bones-killa/w_pi_revolver.webp?v=214eaa05d3",
      "shotKind": "3d",
-     "size": 428488
+     "size": 1021004
     },
     {
-     "file": "e2922834ae52dbb6d878ad97-w_sb_minismg.glb",
+     "file": "7fa6265466b22bed48fe5f1c-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/bones-killa/w_sb_minismg.webp?v=0678d5fff3",
      "shotKind": "3d",
-     "size": 546296
+     "size": 1572740
     },
     {
-     "file": "3324f670d943b22ce68337e8-w_sg_assaultshotgun.glb",
+     "file": "9e54ea8491ea7b94c2e110c7-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/bones-killa/w_sg_assaultshotgun.webp?v=09517a6985",
      "shotKind": "3d",
-     "size": 640108
+     "size": 1219988
     }
    ],
    "name": "Bones Killa",
@@ -1088,39 +1088,39 @@
    "id": "classic-killa",
    "models3d": [
     {
-     "file": "09f5586095d697a9e49f9a31-w_ar_carbinerifle.glb",
+     "file": "9f08f84c1fd2dab07f5973f7-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/classic-killa/w_ar_carbinerifle.webp?v=61a8f4f515",
      "shotKind": "3d",
-     "size": 161868
+     "size": 389856
     },
     {
-     "file": "35882005bdf53a932a14aabc-w_ar_specialcarbine.glb",
+     "file": "fd3cad7c17e49fade917462b-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/classic-killa/w_ar_specialcarbine.webp?v=bb51b05688",
      "shotKind": "3d",
-     "size": 92592
+     "size": 211720
     },
     {
-     "file": "c2c611f915e3b689f8969cb7-w_pi_revolver.glb",
+     "file": "ac209aa05133a577f65ba85c-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/classic-killa/w_pi_revolver.webp?v=aedea5a692",
      "shotKind": "3d",
-     "size": 96980
+     "size": 243096
     },
     {
-     "file": "2ad5ac36717f3d8c452862de-w_sb_minismg.glb",
+     "file": "8aa91422f8eb256f83a1e203-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/classic-killa/w_sb_minismg.webp?v=60afcd55f9",
      "shotKind": "3d",
-     "size": 81512
+     "size": 190896
     },
     {
-     "file": "96807e7025fa15c638962cc7-w_sg_assaultshotgun.glb",
+     "file": "f73aa8732d6da6b03a482ca0-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/classic-killa/w_sg_assaultshotgun.webp?v=ccf0129914",
      "shotKind": "3d",
-     "size": 86520
+     "size": 196636
     }
    ],
    "name": "Classic Killa",
@@ -1283,32 +1283,32 @@
    "id": "ghost-killa",
    "models3d": [
     {
-     "file": "7361e072e4b8477ec93365e6-w_ar_carbinerifle.glb",
+     "file": "0d15f4888b7ce47c8347ea37-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/ghost-killa/w_ar_carbinerifle.webp?v=7c18927980",
      "shotKind": "3d",
-     "size": 117792
+     "size": 219024
     },
     {
-     "file": "21807c076f04d648a7319648-w_ar_specialcarbine.glb",
+     "file": "7cd5ac55d05b02d64b240a37-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/ghost-killa/w_ar_specialcarbine.webp?v=28b31fd745",
      "shotKind": "3d",
-     "size": 639308
+     "size": 839908
     },
     {
-     "file": "70c4955dbcdbc6cd03a4b113-w_pi_revolver.glb",
+     "file": "d94fb6247a20d7d0addf364e-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/ghost-killa/w_pi_revolver.webp?v=4a2dbea01b",
      "shotKind": "3d",
-     "size": 222588
+     "size": 506316
     },
     {
-     "file": "4f3a08b710571d9f32393aa2-w_sb_minismg.glb",
+     "file": "8ec1ede0a29836b6bb4975a7-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/ghost-killa/w_sb_minismg.webp?v=0cd3f50924",
      "shotKind": "3d",
-     "size": 544628
+     "size": 600948
     }
    ],
    "name": "Ghost Killa",
@@ -1394,39 +1394,39 @@
    "id": "ghost-v2-killa",
    "models3d": [
     {
-     "file": "2e0be5bf8636065270749b05-w_ar_carbinerifle.glb",
+     "file": "19256fe8e39b51554b02ec78-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/ghost-v2-killa/w_ar_carbinerifle.webp?v=8e0075359a",
      "shotKind": "3d",
-     "size": 742208
+     "size": 1110144
     },
     {
-     "file": "8cc495148c84d1ed5f73e67d-w_ar_specialcarbine.glb",
+     "file": "304aa2a42b2d2f1d19906b29-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/ghost-v2-killa/w_ar_specialcarbine.webp?v=6385d4d21a",
      "shotKind": "3d",
-     "size": 724680
+     "size": 1044504
     },
     {
-     "file": "cc35319e2ad7f8e9f05338bf-w_pi_revolver.glb",
+     "file": "251de3acda857f4084e806bd-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/ghost-v2-killa/w_pi_revolver.webp?v=fbe4543da6",
      "shotKind": "3d",
-     "size": 635876
+     "size": 950720
     },
     {
-     "file": "566baa5175e56724a1713cae-w_sb_minismg.glb",
+     "file": "1d3924d7b6f448dafe305303-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/ghost-v2-killa/w_sb_minismg.webp?v=f216d009ca",
      "shotKind": "3d",
-     "size": 677404
+     "size": 921120
     },
     {
-     "file": "7a3c79293309cf9cc99bef78-w_sg_assaultshotgun.glb",
+     "file": "a89e7ee2348aafbd04cbca4f-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/ghost-v2-killa/w_sg_assaultshotgun.webp?v=7cc00f9030",
      "shotKind": "3d",
-     "size": 628896
+     "size": 895900
     }
    ],
    "name": "Ghost v2 Killa",
@@ -1528,116 +1528,116 @@
    "id": "glow-x-ray",
    "models3d": [
     {
-     "file": "f2cf57b378120dfb69f6ad17-w_ar_assaultrifle.glb",
+     "file": "4e8575187f53332a72a8dfab-w_ar_assaultrifle.glb",
      "name": "Assault Rifle",
      "shot": "shots/glow-x-ray/w_ar_assaultrifle.webp?v=bb5e57fe2b",
      "shotKind": "3d",
-     "size": 28720
+     "size": 61928
     },
     {
-     "file": "2ef0884054d5e012328e1bfa-w_ar_carbinerifle.glb",
+     "file": "809a6e111ffab3543d89aa6e-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/glow-x-ray/w_ar_carbinerifle.webp?v=55d1b73cbf",
      "shotKind": "3d",
-     "size": 34656
+     "size": 75972
     },
     {
-     "file": "2d609ac1ff86af09dfecd824-w_ar_carbineriflemk2.glb",
+     "file": "9eaa17927215d1f7cef3f8e3-w_ar_carbineriflemk2.glb",
      "name": "Carbine Rifle Mk II",
      "shot": "shots/glow-x-ray/w_ar_carbineriflemk2.webp?v=da0766bdce",
      "shotKind": "3d",
-     "size": 985224
+     "size": 1495452
     },
     {
-     "file": "28412a6b60d3a5a813b2dd87-w_ar_heavyrifleh.glb",
+     "file": "99dd9b87b23b83e0a97d596e-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
      "shot": "shots/glow-x-ray/w_ar_heavyrifleh.webp?v=28a4ccfa49",
      "shotKind": "3d",
-     "size": 1077160
+     "size": 1717176
     },
     {
-     "file": "47e118d6d669da0dabb8b497-w_ar_musket.glb",
+     "file": "47202d345609fe6c499bec63-w_ar_musket.glb",
      "name": "Musket",
      "shot": "shots/glow-x-ray/w_ar_musket.webp?v=2024280163",
      "shotKind": "3d",
-     "size": 118628
+     "size": 224788
     },
     {
-     "file": "daa2e2f1b83ef5122b11b114-w_ar_specialcarbine.glb",
+     "file": "f1445d9483637922ce96da7e-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/glow-x-ray/w_ar_specialcarbine.webp?v=dfff91970e",
      "shotKind": "3d",
-     "size": 276644
+     "size": 493284
     },
     {
-     "file": "9ca7cb41b21b28ffcca07aee-w_pi_appistol.glb",
+     "file": "230e28055d139679b937593a-w_pi_appistol.glb",
      "name": "AP Pistol",
      "shot": "shots/glow-x-ray/w_pi_appistol.webp?v=6f7bd9f743",
      "shotKind": "3d",
-     "size": 13708
+     "size": 23488
     },
     {
-     "file": "30875f022d6e01b96bedc269-w_pi_heavypistol.glb",
+     "file": "5e4406029b869c78665d9dd1-w_pi_heavypistol.glb",
      "name": "Heavy Pistol",
      "shot": "shots/glow-x-ray/w_pi_heavypistol.webp?v=a2239df006",
      "shotKind": "3d",
-     "size": 15628
+     "size": 28308
     },
     {
-     "file": "677083ac9706579c76dd8fec-w_pi_revolver.glb",
+     "file": "8e6ae480444254132089e3ad-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/glow-x-ray/w_pi_revolver.webp?v=46db5c1ff4",
      "shotKind": "3d",
-     "size": 431116
+     "size": 589620
     },
     {
-     "file": "38c31edfae36784dae7315a9-w_sb_compactsmg.glb",
+     "file": "d5aa7e894a3047377c9bdac7-w_sb_compactsmg.glb",
      "name": "Compact SMG",
      "shot": "shots/glow-x-ray/w_sb_compactsmg.webp?v=5ca656d19c",
      "shotKind": "3d",
-     "size": 38816
+     "size": 80280
     },
     {
-     "file": "64c3ff4d5b412a44e8fb8140-w_sg_heavyshotgun.glb",
+     "file": "515282bb9078494810d32e63-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/glow-x-ray/w_sg_heavyshotgun.webp?v=70d9516790",
      "shotKind": "3d",
-     "size": 613516
+     "size": 829808
     },
     {
-     "file": "ebb241a98dd8962a708a9d14-w_sr_heavysniper.glb",
+     "file": "83be2cb2d6ad10ba135e0e9b-w_sr_heavysniper.glb",
      "name": "Heavy Sniper",
      "shot": "shots/glow-x-ray/w_sr_heavysniper.webp?v=92854ac9c2",
      "shotKind": "3d",
-     "size": 18496
+     "size": 37500
     },
     {
-     "file": "7e5463f345ea49a5619ba2f5-w_sr_heavysnipermk2.glb",
+     "file": "3c6d40dc8dab0713dc6ed4f4-w_sr_heavysnipermk2.glb",
      "name": "Heavy Sniper Mk II",
      "shot": "shots/glow-x-ray/w_sr_heavysnipermk2.webp?v=d824c3fcb9",
      "shotKind": "3d",
-     "size": 167648
+     "size": 232168
     },
     {
-     "file": "1b30fea9679313780b97df89-w_sr_marksmanriflemk2.glb",
+     "file": "022cb55ef0fdc8688c2f5338-w_sr_marksmanriflemk2.glb",
      "name": "Marksman Rifle Mk II",
      "shot": "shots/glow-x-ray/w_sr_marksmanriflemk2.webp?v=1cab1bd5db",
      "shotKind": "3d",
-     "size": 66916
+     "size": 169832
     },
     {
-     "file": "4a66078920578ec9baeb588b-w_sr_mr_mk2_barrel_1.glb",
+     "file": "ec600a7acb1531f3f5b5989a-w_sr_mr_mk2_barrel_1.glb",
      "name": "Mr Mk2 Barrel 1",
      "shot": "shots/glow-x-ray/w_sr_mr_mk2_barrel_1.webp?v=e38a877625",
      "shotKind": "3d",
-     "size": 63408
+     "size": 74464
     },
     {
-     "file": "c16f014079b3b3c070e2eb41-w_sr_precisionrifle_reh.glb",
+     "file": "e9dd5aa1f05ef237447f9539-w_sr_precisionrifle_reh.glb",
      "name": "Precision Rifle",
      "shot": "shots/glow-x-ray/w_sr_precisionrifle_reh.webp?v=95daec0305",
      "shotKind": "3d",
-     "size": 272868
+     "size": 534032
     }
    ],
    "name": "Glow X-ray",
@@ -1703,39 +1703,39 @@
    "id": "godmode-killa",
    "models3d": [
     {
-     "file": "a960dbaee6072a93a9250e10-w_ar_carbinerifle.glb",
+     "file": "92512c1c182f9893cc64adab-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/godmode-killa/w_ar_carbinerifle.webp?v=b8f033de71",
      "shotKind": "3d",
-     "size": 925216
+     "size": 971828
     },
     {
-     "file": "e7edc9aee3feebda55db590b-w_ar_specialcarbine.glb",
+     "file": "65ca8060e0e4c3ce834c799e-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/godmode-killa/w_ar_specialcarbine.webp?v=27904a144a",
      "shotKind": "3d",
-     "size": 952668
+     "size": 989192
     },
     {
-     "file": "fd2d8ff9f523b446eac353b8-w_pi_revolver.glb",
+     "file": "c999b158723de114b119a2e3-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/godmode-killa/w_pi_revolver.webp?v=7cb330b1d2",
      "shotKind": "3d",
-     "size": 567440
+     "size": 611264
     },
     {
-     "file": "218498d07c97d0f1e7ec9e85-w_sb_minismg.glb",
+     "file": "4adbd445f2b99ae8c741e956-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/godmode-killa/w_sb_minismg.webp?v=39cc9d730d",
      "shotKind": "3d",
-     "size": 896396
+     "size": 924584
     },
     {
-     "file": "7e6c8b291747c0eb3a722a9c-w_sg_assaultshotgun.glb",
+     "file": "49cd33de60602e11a5331cd5-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/godmode-killa/w_sg_assaultshotgun.webp?v=198a50072a",
      "shotKind": "3d",
-     "size": 948356
+     "size": 976740
     }
    ],
    "name": "Godmode Killa",
@@ -1837,32 +1837,32 @@
    "id": "killa-archangel",
    "models3d": [
     {
-     "file": "3b903cc37c47dc9a3d549530-w_ar_carbinerifle.glb",
+     "file": "8fdd3371705503c5677e91fe-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/killa-archangel/w_ar_carbinerifle.webp?v=0e69c9c060",
      "shotKind": "3d",
-     "size": 2092800
+     "size": 9167612
     },
     {
-     "file": "806f1c4e288eee8299c04a76-w_ar_specialcarbine.glb",
+     "file": "548f01fe142b407debbc732f-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/killa-archangel/w_ar_specialcarbine.webp?v=90ab3040c3",
      "shotKind": "3d",
-     "size": 987716
+     "size": 4457524
     },
     {
-     "file": "c4bf02d7b6e1e5ad537391d5-w_pi_revolver.glb",
+     "file": "2e44ca4e7d1395e51160ed33-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/killa-archangel/w_pi_revolver.webp?v=045fe5bd8b",
      "shotKind": "3d",
-     "size": 1134876
+     "size": 4670744
     },
     {
-     "file": "5a9a426bcf60c544e6b36b09-w_sb_minismg.glb",
+     "file": "4281c5bb71115dc1f96396a6-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/killa-archangel/w_sb_minismg.webp?v=d0fbbda504",
      "shotKind": "3d",
-     "size": 1035100
+     "size": 4557760
     }
    ],
    "name": "Killa Archangel",
@@ -1947,60 +1947,60 @@
    "id": "killa-liquid-black",
    "models3d": [
     {
-     "file": "1437fbe32a91caad37000474-w_ar_carbinerifle.glb",
+     "file": "c389237450619836740b5817-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/killa-liquid-black/w_ar_carbinerifle.webp?v=be6e4ef186",
      "shotKind": "3d",
-     "size": 141056
+     "size": 432436
     },
     {
-     "file": "ae74258f4a6fc79218a86505-w_ar_heavyrifleh.glb",
+     "file": "c26d9f16f3db57a6f8dfe1a3-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
      "shot": "shots/killa-liquid-black/w_ar_heavyrifleh.webp?v=a7c85e0373",
      "shotKind": "3d",
-     "size": 153212
+     "size": 470792
     },
     {
-     "file": "7855791b12e21256a1f84aca-w_ar_specialcarbine.glb",
+     "file": "4b3364ab9fe9b92a280e25cc-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/killa-liquid-black/w_ar_specialcarbine.webp?v=8060ec10ef",
      "shotKind": "3d",
-     "size": 120700
+     "size": 366788
     },
     {
-     "file": "06050af7eaf3750b40fe8666-w_pi_revolver.glb",
+     "file": "80c8a45d6e2a7661a74e648e-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/killa-liquid-black/w_pi_revolver.webp?v=fdf4ad242c",
      "shotKind": "3d",
-     "size": 98780
+     "size": 293676
     },
     {
-     "file": "415369004c1b1cd0c4ecfbc8-w_sb_minismg.glb",
+     "file": "128d318a5c2416de31f9eedb-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/killa-liquid-black/w_sb_minismg.webp?v=cb9049be37",
      "shotKind": "3d",
-     "size": 77600
+     "size": 222880
     },
     {
-     "file": "b324d77cee43d1955c681ec6-w_sg_assaultshotgun.glb",
+     "file": "eda76f6499d00817704cabc5-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/killa-liquid-black/w_sg_assaultshotgun.webp?v=41c629b313",
      "shotKind": "3d",
-     "size": 199344
+     "size": 465192
     },
     {
-     "file": "82e906e4806763e6308a5892-w_sg_heavyshotgun.glb",
+     "file": "77bc7792499af063cb28a7c2-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/killa-liquid-black/w_sg_heavyshotgun.webp?v=29b48660b4",
      "shotKind": "3d",
-     "size": 90592
+     "size": 282648
     },
     {
-     "file": "a0d542240a011e8125ff2bdd-w_sr_heavysnipermk2.glb",
+     "file": "182f2e9394264f16836d8070-w_sr_heavysnipermk2.glb",
      "name": "Heavy Sniper Mk II",
      "shot": "shots/killa-liquid-black/w_sr_heavysnipermk2.webp?v=ad2d210995",
      "shotKind": "3d",
-     "size": 420944
+     "size": 1096484
     }
    ],
    "name": "Killa Liquid Black",
@@ -2086,32 +2086,32 @@
    "id": "killa-pink-hologramm",
    "models3d": [
     {
-     "file": "7670f0d7dcf5181a552a85ec-w_ar_carbinerifle.glb",
+     "file": "ffbb52fc1b52986da1e8fa72-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/killa-pink-hologramm/w_ar_carbinerifle.webp?v=84907b88cd",
      "shotKind": "3d",
-     "size": 139108
+     "size": 277260
     },
     {
-     "file": "23f687c473183abdbfa1bbe5-w_ar_specialcarbine.glb",
+     "file": "dce726531218cc4860e6dd45-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/killa-pink-hologramm/w_ar_specialcarbine.webp?v=1094bf33c5",
      "shotKind": "3d",
-     "size": 111584
+     "size": 146580
     },
     {
-     "file": "bdcc36acfb1db92163f8c423-w_pi_revolver.glb",
+     "file": "06fab1a75447f457bdb4c70a-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/killa-pink-hologramm/w_pi_revolver.webp?v=eb01f7b321",
      "shotKind": "3d",
-     "size": 120784
+     "size": 217096
     },
     {
-     "file": "0ff434c2a451fc81cf5b417f-w_sb_minismg.glb",
+     "file": "4e8a0c3ddbb26c6adf3fbb2c-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/killa-pink-hologramm/w_sb_minismg.webp?v=aad4ea4bb4",
      "shotKind": "3d",
-     "size": 94576
+     "size": 123292
     }
    ],
    "name": "Killa Pink Hologramm",
@@ -2213,60 +2213,60 @@
    "id": "killa-silence-gradient",
    "models3d": [
     {
-     "file": "2da71603c573a382cbf434c9-w_ar_carbinerifle.glb",
+     "file": "cf37e930cf7018ac26a26c6d-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/killa-silence-gradient/w_ar_carbinerifle.webp?v=8f0e2a4a0a",
      "shotKind": "3d",
-     "size": 704064
+     "size": 2437824
     },
     {
-     "file": "d919bfd850379fe99022f00f-w_ar_specialcarbine.glb",
+     "file": "bffc999a74522899cedbadc3-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/killa-silence-gradient/w_ar_specialcarbine.webp?v=fb27225c29",
      "shotKind": "3d",
-     "size": 59672
+     "size": 129188
     },
     {
-     "file": "7051abf8eb56219298ded660-w_pi_revolver.glb",
+     "file": "24aff635ceed528102b6c7ff-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/killa-silence-gradient/w_pi_revolver.webp?v=d2e9bbffdc",
      "shotKind": "3d",
-     "size": 383408
+     "size": 858816
     },
     {
-     "file": "a50e248a620a754b9ba54c65-w_pi_stungun.glb",
+     "file": "8945606c1cac65231b3bdfab-w_pi_stungun.glb",
      "name": "Stun Gun",
      "shot": "shots/killa-silence-gradient/w_pi_stungun.webp?v=21fae5c4ac",
      "shotKind": "3d",
-     "size": 14412
+     "size": 24980
     },
     {
-     "file": "106ba0c2db6042adfc101f64-w_sb_minismg.glb",
+     "file": "a841908fa181c91c874a9ad4-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/killa-silence-gradient/w_sb_minismg.webp?v=ce6553c750",
      "shotKind": "3d",
-     "size": 47308
+     "size": 117704
     },
     {
-     "file": "e6c4c430f6f28a5d98763f33-w_sg_assaultshotgun.glb",
+     "file": "2c264313682e2c536561076e-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/killa-silence-gradient/w_sg_assaultshotgun.webp?v=ce7255aee8",
      "shotKind": "3d",
-     "size": 49088
+     "size": 110328
     },
     {
-     "file": "ca65864cb8ae836ea39d083e-w_sg_heavyshotgun.glb",
+     "file": "4ed207bad6c631fef3bd941e-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/killa-silence-gradient/w_sg_heavyshotgun.webp?v=129fafd558",
      "shotKind": "3d",
-     "size": 39752
+     "size": 87904
     },
     {
-     "file": "c4d08a89ee5597de9ca8c36b-w_sg_pumpshotgun.glb",
+     "file": "958a2f085d8c8b1fe6e8ab1a-w_sg_pumpshotgun.glb",
      "name": "Pump Shotgun",
      "shot": "shots/killa-silence-gradient/w_sg_pumpshotgun.webp?v=61c0aa77a1",
      "shotKind": "3d",
-     "size": 39056
+     "size": 85888
     }
    ],
    "name": "Killa Silence Gradient",
@@ -2368,46 +2368,46 @@
    "id": "killa-white-liquid",
    "models3d": [
     {
-     "file": "9d3044fe6ef55ecdef4fb0a8-w_ar_carbinerifle.glb",
+     "file": "bccd00c992b8732c4fd0fdbc-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/killa-white-liquid/w_ar_carbinerifle.webp?v=ae65160fcd",
      "shotKind": "3d",
-     "size": 671960
+     "size": 3245004
     },
     {
-     "file": "5a1f8f7cf72c8be5f704c524-w_ar_specialcarbine.glb",
+     "file": "7b762957d57b84c8486fc5e5-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/killa-white-liquid/w_ar_specialcarbine.webp?v=8bd65c1e0c",
      "shotKind": "3d",
-     "size": 208600
+     "size": 679096
     },
     {
-     "file": "f5c12adc1eea9eb90ea1c166-w_pi_revolver.glb",
+     "file": "fde26aa829cc9c5e41512e85-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/killa-white-liquid/w_pi_revolver.webp?v=f554821ee7",
      "shotKind": "3d",
-     "size": 98860
+     "size": 293676
     },
     {
-     "file": "7a015255fe248e7bb965f96c-w_sb_minismg.glb",
+     "file": "648dfcab3d91de72b48340a4-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/killa-white-liquid/w_sb_minismg.webp?v=f7406d8390",
      "shotKind": "3d",
-     "size": 79232
+     "size": 229040
     },
     {
-     "file": "4428862c3baf73e4e267a039-w_sg_assaultshotgun.glb",
+     "file": "b864bb2ee121e18b846e1c19-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/killa-white-liquid/w_sg_assaultshotgun.webp?v=d7d25a45c6",
      "shotKind": "3d",
-     "size": 199416
+     "size": 465232
     },
     {
-     "file": "e25c55b453a1cc05c8c2f88f-w_sg_heavyshotgun.glb",
+     "file": "326a88334f56e07edccf9470-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/killa-white-liquid/w_sg_heavyshotgun.webp?v=32642d1dea",
      "shotKind": "3d",
-     "size": 90584
+     "size": 282652
     }
    ],
    "name": "Killa White Liquid",
@@ -2493,39 +2493,39 @@
    "id": "lanaykin",
    "models3d": [
     {
-     "file": "9a072bdfd4d6d54649ea4bd5-w_ar_carbinerifle.glb",
+     "file": "beaeca2d78a7a8c2a696aee4-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/lanaykin/w_ar_carbinerifle.webp?v=de5d3473d2",
      "shotKind": "3d",
-     "size": 272496
+     "size": 581784
     },
     {
-     "file": "5c6099ccbe834f58ae0c84d1-w_ar_specialcarbine.glb",
+     "file": "67f855623a565ccb506e1811-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/lanaykin/w_ar_specialcarbine.webp?v=26db45e28e",
      "shotKind": "3d",
-     "size": 249996
+     "size": 539008
     },
     {
-     "file": "91c09b5eba57239ca46178bc-w_pi_revolver.glb",
+     "file": "cc3899b882d7327b29080aa8-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/lanaykin/w_pi_revolver.webp?v=cb8adf96be",
      "shotKind": "3d",
-     "size": 144384
+     "size": 306348
     },
     {
-     "file": "798dcb3582981c8c2d97bfd9-w_sb_minismg.glb",
+     "file": "9cd47d63f40e4dbf47a62076-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/lanaykin/w_sb_minismg.webp?v=8916e94108",
      "shotKind": "3d",
-     "size": 139480
+     "size": 289884
     },
     {
-     "file": "885ca162c8e2762f8f5cb799-w_sg_assaultshotgun.glb",
+     "file": "fcdba960efb0fc5c38458aea-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/lanaykin/w_sg_assaultshotgun.webp?v=5564004ebe",
      "shotKind": "3d",
-     "size": 241052
+     "size": 510320
     }
    ],
    "name": "Lanaykin",
@@ -2630,39 +2630,39 @@
    "id": "lighthouse-killa",
    "models3d": [
     {
-     "file": "04516397eaea9f61d4974f1f-w_ar_carbinerifle.glb",
+     "file": "2d5e52168440a6c2323e56b8-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/lighthouse-killa/w_ar_carbinerifle.webp?v=4d2b5bc073",
      "shotKind": "3d",
-     "size": 748928
+     "size": 795540
     },
     {
-     "file": "3d183a873b7ad1b683f29880-w_ar_specialcarbine.glb",
+     "file": "ee4de235bda05489ac2c4c17-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/lighthouse-killa/w_ar_specialcarbine.webp?v=d327da8484",
      "shotKind": "3d",
-     "size": 868296
+     "size": 904820
     },
     {
-     "file": "8d77d03c411b0c36f601c035-w_pi_revolver.glb",
+     "file": "76c185cfc71fe80303a405a3-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/lighthouse-killa/w_pi_revolver.webp?v=02e95f58d5",
      "shotKind": "3d",
-     "size": 425976
+     "size": 469800
     },
     {
-     "file": "d32a14e7f2e0a5a88906ed70-w_sb_minismg.glb",
+     "file": "f9813a65c7d6e6e6665791d7-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/lighthouse-killa/w_sb_minismg.webp?v=07ad4ba3a5",
      "shotKind": "3d",
-     "size": 700712
+     "size": 728896
     },
     {
-     "file": "b3f91b159aabf86c7c00c1ef-w_sg_assaultshotgun.glb",
+     "file": "0760b5fa9ae6a7c8fe9a3ac1-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/lighthouse-killa/w_sg_assaultshotgun.webp?v=bf66842b30",
      "shotKind": "3d",
-     "size": 776024
+     "size": 804404
     }
    ],
    "name": "Lighthouse Killa",
@@ -2764,39 +2764,39 @@
    "id": "marble-killa",
    "models3d": [
     {
-     "file": "1f9df9b72d90e88da3fc4aca-w_ar_carbinerifle.glb",
+     "file": "4d88ecac6f591712239e55c1-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/marble-killa/w_ar_carbinerifle.webp?v=c8269d0c89",
      "shotKind": "3d",
-     "size": 653356
+     "size": 699944
     },
     {
-     "file": "0c0065d27164521ee3c378aa-w_ar_specialcarbine.glb",
+     "file": "27e5541bb405063b2e845bae-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/marble-killa/w_ar_specialcarbine.webp?v=7aa575f07f",
      "shotKind": "3d",
-     "size": 683976
+     "size": 720476
     },
     {
-     "file": "ead4916b7993bb8525f69e0d-w_pi_revolver.glb",
+     "file": "d8dcf020e0ae324e24c64e5a-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/marble-killa/w_pi_revolver.webp?v=acd36534b7",
      "shotKind": "3d",
-     "size": 342524
+     "size": 386332
     },
     {
-     "file": "1b9ca68b96c157b1919e60cb-w_sb_minismg.glb",
+     "file": "0e3f5511d51727c236dbfe32-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/marble-killa/w_sb_minismg.webp?v=c8593bef07",
      "shotKind": "3d",
-     "size": 632888
+     "size": 661056
     },
     {
-     "file": "f21b5868b941156d8f8cf51a-w_sg_assaultshotgun.glb",
+     "file": "60cbd2a736e4e74eec8ec5a3-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/marble-killa/w_sg_assaultshotgun.webp?v=80d29867d2",
      "shotKind": "3d",
-     "size": 679104
+     "size": 707456
     }
    ],
    "name": "Marble Killa",
@@ -2898,81 +2898,81 @@
    "id": "nightmare",
    "models3d": [
     {
-     "file": "a2c44dbdde57805a0d205033-w_ar_carbinerifle.glb",
+     "file": "9b98b5bb01373d2ccdc240b2-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/nightmare/w_ar_carbinerifle.webp?v=fdafb7ef34",
      "shotKind": "3d",
-     "size": 452164
+     "size": 1132500
     },
     {
-     "file": "f1675dc43dac1e64a683bcfb-w_ar_heavyrifleh.glb",
+     "file": "02f35d19647d515e7acd4e30-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
      "shot": "shots/nightmare/w_ar_heavyrifleh.webp?v=9f0fa32ded",
      "shotKind": "3d",
-     "size": 610352
+     "size": 1745196
     },
     {
-     "file": "9307a8bfb0995883998a0aa4-w_ar_specialcarbine.glb",
+     "file": "ee8d214497d8b0312380fe1b-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/nightmare/w_ar_specialcarbine.webp?v=8e2121315d",
      "shotKind": "3d",
-     "size": 461416
+     "size": 1111660
     },
     {
-     "file": "7edd02b6a813756cfb14cd39-w_ar_specialcarbinemk2.glb",
+     "file": "be06189d75f7f904271b8d4b-w_ar_specialcarbinemk2.glb",
      "name": "Special Carbine Mk II",
      "shot": "shots/nightmare/w_ar_specialcarbinemk2.webp?v=b02dcf985c",
      "shotKind": "3d",
-     "size": 717752
+     "size": 2025772
     },
     {
-     "file": "83746b63a0d9fb21b281ca57-w_sb_minismg.glb",
+     "file": "809fb41a1bd44f1f34e65f98-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/nightmare/w_sb_minismg.webp?v=464b70d18a",
      "shotKind": "3d",
-     "size": 287532
+     "size": 709720
     },
     {
-     "file": "9e08c33e4f61385a541bb6a4-w_sg_assaultshotgun.glb",
+     "file": "dd3b7a955eda7f6825bd6ad7-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/nightmare/w_sg_assaultshotgun.webp?v=bb333b713f",
      "shotKind": "3d",
-     "size": 356936
+     "size": 880312
     },
     {
-     "file": "18bd2ad4d47feef76d143a9e-w_sg_heavyshotgun.glb",
+     "file": "353e8addaa751c1f59f5c8c1-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/nightmare/w_sg_heavyshotgun.webp?v=5120e2359d",
      "shotKind": "3d",
-     "size": 186864
+     "size": 377780
     },
     {
-     "file": "5177725ff81ef5405aeaf0a7-w_sr_heavysniper.glb",
+     "file": "6468c95315f8233da2794b09-w_sr_heavysniper.glb",
      "name": "Heavy Sniper",
      "shot": "shots/nightmare/w_sr_heavysniper.webp?v=64079cf04a",
      "shotKind": "3d",
-     "size": 18180
+     "size": 38720
     },
     {
-     "file": "b03e247ea3e13cdb27608042-w_sr_heavysnipermk2.glb",
+     "file": "4e6860350fabff986dd932e2-w_sr_heavysnipermk2.glb",
      "name": "Heavy Sniper Mk II",
      "shot": "shots/nightmare/w_sr_heavysnipermk2.webp?v=fdb2718fdd",
      "shotKind": "3d",
-     "size": 50988
+     "size": 121580
     },
     {
-     "file": "d236fd5739fc9e3116b96d9b-w_sr_marksmanriflemk2.glb",
+     "file": "007c6ec0e8ac869cded68833-w_sr_marksmanriflemk2.glb",
      "name": "Marksman Rifle Mk II",
      "shot": "shots/nightmare/w_sr_marksmanriflemk2.webp?v=4c0e1c28f4",
      "shotKind": "3d",
-     "size": 79360
+     "size": 193448
     },
     {
-     "file": "4b6eebadde5423e83c031042-w_sr_precisionrifle_reh.glb",
+     "file": "0f375521ee033c276983bed7-w_sr_precisionrifle_reh.glb",
      "name": "Precision Rifle",
      "shot": "shots/nightmare/w_sr_precisionrifle_reh.webp?v=bd9c2b11ee",
      "shotKind": "3d",
-     "size": 91192
+     "size": 226652
     }
    ],
    "name": "Nightmare",
@@ -3021,67 +3021,67 @@
    "id": "spider-man-v2-240",
    "models3d": [
     {
-     "file": "fd03be96e11ee965b3513d3e-w_ar_carbinerifle.glb",
+     "file": "1ae49a2f38227a8baba2a781-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/spider-man-v2-240/w_ar_carbinerifle.webp?v=286180a490",
      "shotKind": "3d",
-     "size": 2870828
+     "size": 3436656
     },
     {
-     "file": "2292e5c22365a4f26c3df82f-w_ar_heavyrifleh.glb",
+     "file": "e6eca7d3e1d6a45c53695e2e-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
      "shot": "shots/spider-man-v2-240/w_ar_heavyrifleh.webp?v=29ab5c4e26",
      "shotKind": "3d",
-     "size": 1118808
+     "size": 2461660
     },
     {
-     "file": "d350d6364cd72e6355a11888-w_ar_specialcarbine.glb",
+     "file": "bc08a26a109fb95ae840c8fb-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/spider-man-v2-240/w_ar_specialcarbine.webp?v=1792daca5c",
      "shotKind": "3d",
-     "size": 3097704
+     "size": 4017816
     },
     {
-     "file": "8a5fe294cf972d45bbd0f249-w_mg_combatmgmk2.glb",
+     "file": "e201a3ae7c5bee3540e1703e-w_mg_combatmgmk2.glb",
      "name": "Combat MG Mk II",
      "shot": "shots/spider-man-v2-240/w_mg_combatmgmk2.webp?v=80fca48d26",
      "shotKind": "3d",
-     "size": 2353544
+     "size": 3234636
     },
     {
-     "file": "3f5512d7a1bf1d1a98995a73-w_pi_revolver.glb",
+     "file": "0513644c74fac4554eb13e17-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/spider-man-v2-240/w_pi_revolver.webp?v=bb2d55675f",
      "shotKind": "3d",
-     "size": 800700
+     "size": 1515664
     },
     {
-     "file": "bf37b9d541a25297a641a895-w_sb_minismg.glb",
+     "file": "a8dddd36a5894ca6f6e70f50-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/spider-man-v2-240/w_sb_minismg.webp?v=8c6393d5c3",
      "shotKind": "3d",
-     "size": 2199912
+     "size": 2555672
     },
     {
-     "file": "a1af6a312b88e6fa585b766b-w_sg_assaultshotgun.glb",
+     "file": "82e2353e68f15b3d66704059-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/spider-man-v2-240/w_sg_assaultshotgun.webp?v=0e9ae8db52",
      "shotKind": "3d",
-     "size": 2999132
+     "size": 3819944
     },
     {
-     "file": "381716bdfdf5db70363ba7ac-w_sg_heavyshotgun.glb",
+     "file": "7c085a09ece8d0b315021689-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/spider-man-v2-240/w_sg_heavyshotgun.webp?v=e96941bc89",
      "shotKind": "3d",
-     "size": 2476836
+     "size": 3389000
     },
     {
-     "file": "e402114587bf620aecef6352-w_sr_heavysniper.glb",
+     "file": "6344fc1ae3c928f36d94def4-w_sr_heavysniper.glb",
      "name": "Heavy Sniper",
      "shot": "shots/spider-man-v2-240/w_sr_heavysniper.webp?v=63c858ffa7",
      "shotKind": "3d",
-     "size": 2455652
+     "size": 3644852
     }
    ],
    "name": "Spider Man v2 240",
@@ -3183,39 +3183,39 @@
    "id": "surface-hardening",
    "models3d": [
     {
-     "file": "e56e0a787fae7cd9cdc8ecf9-w_ar_carbinerifle.glb",
+     "file": "c71519dde17b8631fd829d6c-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/surface-hardening/w_ar_carbinerifle.webp?v=fad83baa5b",
      "shotKind": "3d",
-     "size": 594640
+     "size": 641256
     },
     {
-     "file": "abaef2277e1ed2387ec43af3-w_ar_specialcarbine.glb",
+     "file": "828c41e1fb2d7bedb28eb2bb-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/surface-hardening/w_ar_specialcarbine.webp?v=2cf8163eba",
      "shotKind": "3d",
-     "size": 638712
+     "size": 675232
     },
     {
-     "file": "d800ff2da4bdb6e61b0d76e6-w_pi_revolver.glb",
+     "file": "9902f5ac1b8782800e13f938-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/surface-hardening/w_pi_revolver.webp?v=ea4affa50b",
      "shotKind": "3d",
-     "size": 363884
+     "size": 407712
     },
     {
-     "file": "a3a327cd9665a07aec66b5a7-w_sb_minismg.glb",
+     "file": "8ef07c93d9be9eb00731a09e-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/surface-hardening/w_sb_minismg.webp?v=f1980ce573",
      "shotKind": "3d",
-     "size": 551148
+     "size": 579332
     },
     {
-     "file": "f32469d193def70e53562011-w_sg_assaultshotgun.glb",
+     "file": "bb5b3a0bf03dfd0fbc14422e-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/surface-hardening/w_sg_assaultshotgun.webp?v=ca4c854d55",
      "shotKind": "3d",
-     "size": 619088
+     "size": 647468
     }
    ],
    "name": "Surface Hardening",
@@ -3318,39 +3318,39 @@
    "id": "twilight-garden-240",
    "models3d": [
     {
-     "file": "9d80e638413a8989cfe612d8-w_ar_carbinerifle.glb",
+     "file": "f65818eb833766dd58b1158e-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/twilight-garden-240/w_ar_carbinerifle.webp?v=e12ec70928",
      "shotKind": "3d",
-     "size": 2105096
+     "size": 2679944
     },
     {
-     "file": "eff17cfde16282428bb551c1-w_ar_specialcarbine.glb",
+     "file": "be2edd1250193f21e12fa1cf-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/twilight-garden-240/w_ar_specialcarbine.webp?v=3bfbf6809f",
      "shotKind": "3d",
-     "size": 1343232
+     "size": 1501848
     },
     {
-     "file": "9c66881036302bb68ac2e975-w_pi_revolver.glb",
+     "file": "87e4adfe7987fc00e628cf40-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/twilight-garden-240/w_pi_revolver.webp?v=d4df79aa0a",
      "shotKind": "3d",
-     "size": 1030404
+     "size": 1209936
     },
     {
-     "file": "3d113b8947c81b98fda5ac4e-w_sb_minismg.glb",
+     "file": "eadc05f63a5eb0393fab3cfa-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/twilight-garden-240/w_sb_minismg.webp?v=b205d174f5",
      "shotKind": "3d",
-     "size": 2253956
+     "size": 2576688
     },
     {
-     "file": "89f7f1571193ba4fab94642b-w_sg_assaultshotgun.glb",
+     "file": "8aa66db0f58055b9538b232b-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/twilight-garden-240/w_sg_assaultshotgun.webp?v=f3186fb1e8",
      "shotKind": "3d",
-     "size": 2424464
+     "size": 3043600
     }
    ],
    "name": "Twilight Garden 240",
@@ -3453,39 +3453,39 @@
    "id": "untitled-killa",
    "models3d": [
     {
-     "file": "d0f10a42841bbebbe81799fa-w_ar_carbinerifle.glb",
+     "file": "999c82cc82e153401c27f777-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/untitled-killa/w_ar_carbinerifle.webp?v=53d2e459f1",
      "shotKind": "3d",
-     "size": 437240
+     "size": 791944
     },
     {
-     "file": "5f58b8c6ca40a194c6a10335-w_ar_specialcarbine.glb",
+     "file": "a81df7847599884ec15c1e66-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/untitled-killa/w_ar_specialcarbine.webp?v=6c2f057f11",
      "shotKind": "3d",
-     "size": 425048
+     "size": 732692
     },
     {
-     "file": "2a2ed203beb23dc18d25395c-w_pi_revolver.glb",
+     "file": "b56cac09373186793d390e31-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/untitled-killa/w_pi_revolver.webp?v=3c77012323",
      "shotKind": "3d",
-     "size": 325492
+     "size": 624504
     },
     {
-     "file": "0536811150de84a5b7375105-w_sb_minismg.glb",
+     "file": "7680720a83c02d81887940ad-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/untitled-killa/w_sb_minismg.webp?v=3a8083e5f6",
      "shotKind": "3d",
-     "size": 359168
+     "size": 592696
     },
     {
-     "file": "17e0a9f3bd67e9f30d412d33-w_sg_assaultshotgun.glb",
+     "file": "37c2eab499eb52da8af60f2a-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/untitled-killa/w_sg_assaultshotgun.webp?v=cda657a270",
      "shotKind": "3d",
-     "size": 329960
+     "size": 567060
     }
    ],
    "name": "Untitled Killa",
@@ -3588,25 +3588,25 @@
    "id": "valentines-day-killa",
    "models3d": [
     {
-     "file": "5c1fa0deb80ec05ca752be02-w_ar_carbinerifle.glb",
+     "file": "a882554458ec63345e2d7985-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/valentines-day-killa/w_ar_carbinerifle.webp?v=6a4a634a63",
      "shotKind": "3d",
-     "size": 340396
+     "size": 1049600
     },
     {
-     "file": "ec53a0992d9481cd00e6995d-w_ar_specialcarbine.glb",
+     "file": "e204ee90b11eb8ed1a5225d7-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/valentines-day-killa/w_ar_specialcarbine.webp?v=49bc772403",
      "shotKind": "3d",
-     "size": 268068
+     "size": 846456
     },
     {
-     "file": "72b9d2b699870b7181817461-w_sb_minismg.glb",
+     "file": "4743f826fef5599c9dacd31f-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/valentines-day-killa/w_sb_minismg.webp?v=34f6dffbe2",
      "shotKind": "3d",
-     "size": 180444
+     "size": 528628
     }
    ],
    "name": "Valentines Day Killa",
@@ -4850,67 +4850,67 @@
    "id": "161",
    "models3d": [
     {
-     "file": "00c2340cf373f7069a78ccde-w_ar_assaultrifle.glb",
+     "file": "ccd9cff1f21af8e40049d568-w_ar_assaultrifle.glb",
      "name": "Assault Rifle",
      "shot": "shots/161/w_ar_assaultrifle.webp?v=ad66b7e92a",
      "shotKind": "3d",
-     "size": 45868
+     "size": 111728
     },
     {
-     "file": "958a1fdc08c9abb12c8d230e-w_ar_carbinerifle.glb",
+     "file": "f30055a78eff88a61406eee4-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/161/w_ar_carbinerifle.webp?v=fb5df6d9f6",
      "shotKind": "3d",
-     "size": 50584
+     "size": 121888
     },
     {
-     "file": "932967d1e465fe46be727084-w_ar_heavyrifleh.glb",
+     "file": "9214e0deeee7eb9260918010-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
      "shot": "shots/161/w_ar_heavyrifleh.webp?v=83560a677a",
      "shotKind": "3d",
-     "size": 104768
+     "size": 257708
     },
     {
-     "file": "b4a946b0707179f4de479cd7-w_ar_specialcarbine.glb",
+     "file": "c67eae63068688fe95955d41-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/161/w_ar_specialcarbine.webp?v=9203c83439",
      "shotKind": "3d",
-     "size": 70868
+     "size": 188344
     },
     {
-     "file": "54755936d8d18661094cbd3c-w_ar_specialcarbinemk2.glb",
+     "file": "4fe020777a547d0705059a19-w_ar_specialcarbinemk2.glb",
      "name": "Special Carbine Mk II",
      "shot": "shots/161/w_ar_specialcarbinemk2.webp?v=1ceb66a9e6",
      "shotKind": "3d",
-     "size": 89328
+     "size": 203232
     },
     {
-     "file": "7b9576ed79548a2b93648595-w_mg_combatmgmk2.glb",
+     "file": "15ed1f5f4c157ae97d9b69a7-w_mg_combatmgmk2.glb",
      "name": "Combat MG Mk II",
      "shot": "shots/161/w_mg_combatmgmk2.webp?v=f17785cc29",
      "shotKind": "3d",
-     "size": 106840
+     "size": 270308
     },
     {
-     "file": "3c5aef072850072b77b21996-w_sb_minismg.glb",
+     "file": "8102121b2f4720dceb3f8a58-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/161/w_sb_minismg.webp?v=e3dc459be0",
      "shotKind": "3d",
-     "size": 40676
+     "size": 97036
     },
     {
-     "file": "050f48ca535d837dd3aa6c98-w_sg_assaultshotgun.glb",
+     "file": "aa1f298903a618209d292bc6-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/161/w_sg_assaultshotgun.webp?v=10d1598b97",
      "shotKind": "3d",
-     "size": 43232
+     "size": 105176
     },
     {
-     "file": "6b5a284b8b142af4f5e05a03-w_sg_heavyshotgun.glb",
+     "file": "c9783dd824599389ff5b4416-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/161/w_sg_heavyshotgun.webp?v=1b8c533dcd",
      "shotKind": "3d",
-     "size": 72688
+     "size": 176464
     }
    ],
    "name": "161",
@@ -4976,39 +4976,39 @@
    "id": "black-liquid-skulls-240",
    "models3d": [
     {
-     "file": "3c84ecc96e692efb1c9fa9f8-w_ar_carbinerifle.glb",
+     "file": "45356b688594b4e4fd635ceb-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/black-liquid-skulls-240/w_ar_carbinerifle.webp?v=c3af8fc014",
      "shotKind": "3d",
-     "size": 1204928
+     "size": 1975268
     },
     {
-     "file": "d9373fcf0c11beff4eceefc0-w_ar_specialcarbine.glb",
+     "file": "92a1ad419fee1dfafbfd2ff3-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/black-liquid-skulls-240/w_ar_specialcarbine.webp?v=5b4fdfe339",
      "shotKind": "3d",
-     "size": 1091484
+     "size": 1821316
     },
     {
-     "file": "71de9e97d64f4bc2ec282052-w_pi_revolver.glb",
+     "file": "75524fd150005f19674ecf95-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/black-liquid-skulls-240/w_pi_revolver.webp?v=396d0eff94",
      "shotKind": "3d",
-     "size": 719564
+     "size": 1178468
     },
     {
-     "file": "adc8ba816c7bc92e713887e3-w_sb_minismg.glb",
+     "file": "0a7224d5d288b1f8585821cb-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/black-liquid-skulls-240/w_sb_minismg.webp?v=70500e83c2",
      "shotKind": "3d",
-     "size": 867764
+     "size": 1292928
     },
     {
-     "file": "4c8fed44d59a67127bb37b3e-w_sg_assaultshotgun.glb",
+     "file": "32a172c2394979b601ad317e-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/black-liquid-skulls-240/w_sg_assaultshotgun.webp?v=2c099bd077",
      "shotKind": "3d",
-     "size": 1249868
+     "size": 2314088
     }
    ],
    "name": "Black Liquid Skulls 240",
@@ -5126,25 +5126,25 @@
    "id": "by-vegas",
    "models3d": [
     {
-     "file": "2e8132d7b99304f29f6ffecc-w_ar_carbinerifle.glb",
+     "file": "c061a31c16a0363d8257cd2f-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/by-vegas/w_ar_carbinerifle.webp?v=10a3284aab",
      "shotKind": "3d",
-     "size": 324084
+     "size": 486416
     },
     {
-     "file": "f027e350bfe44897dd76a901-w_ar_specialcarbine.glb",
+     "file": "6c94879d6b31ca4df651ea65-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/by-vegas/w_ar_specialcarbine.webp?v=1145eff5e2",
      "shotKind": "3d",
-     "size": 239576
+     "size": 339964
     },
     {
-     "file": "ff3151feacdb15604d8620b6-w_sb_minismg.glb",
+     "file": "40fb6c77a14eb48c01634285-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/by-vegas/w_sb_minismg.webp?v=271f8de863",
      "shotKind": "3d",
-     "size": 309120
+     "size": 387960
     }
    ],
    "name": "by Vegas",
@@ -5192,53 +5192,53 @@
    "id": "charms-week",
    "models3d": [
     {
-     "file": "a1ba16081f4b8727c2845ae7-w_ar_heavyrifleh.glb",
+     "file": "76e80ef0e0a0ff615f2e087b-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
      "shot": "shots/charms-week/w_ar_heavyrifleh.webp?v=5068541af8",
      "shotKind": "3d",
-     "size": 291492
+     "size": 503384
     },
     {
-     "file": "e942c162c3a15e47b539caac-w_ar_specialcarbinemk2.glb",
+     "file": "1e1699d2a58c7520b7a04e29-w_ar_specialcarbinemk2.glb",
      "name": "Special Carbine Mk II",
      "shot": "shots/charms-week/w_ar_specialcarbinemk2.webp?v=c8f8ce9ec7",
      "shotKind": "3d",
-     "size": 299160
+     "size": 521876
     },
     {
-     "file": "59cb56b376238c553445fc3b-w_mg_combatmgmk2.glb",
+     "file": "4268ade011e680bdab252c9b-w_mg_combatmgmk2.glb",
      "name": "Combat MG Mk II",
      "shot": "shots/charms-week/w_mg_combatmgmk2.webp?v=c59ca5b7d5",
      "shotKind": "3d",
-     "size": 412036
+     "size": 650916
     },
     {
-     "file": "35d0eefd64918836c81c6b33-w_sg_assaultshotgun.glb",
+     "file": "7421e5618f6ed86e37b93f91-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/charms-week/w_sg_assaultshotgun.webp?v=423a59e8a8",
      "shotKind": "3d",
-     "size": 286900
+     "size": 461428
     },
     {
-     "file": "8acee2afb6627506d6846fda-w_sg_heavyshotgun.glb",
+     "file": "835456f8bd5b1763a77d9bcc-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/charms-week/w_sg_heavyshotgun.webp?v=18ec1b1e0a",
      "shotKind": "3d",
-     "size": 253224
+     "size": 402824
     },
     {
-     "file": "91e82da4d34ff2bb2e97e18e-w_sr_heavysnipermk2.glb",
+     "file": "05b204cc0ac8e37016e2c81d-w_sr_heavysnipermk2.glb",
      "name": "Heavy Sniper Mk II",
      "shot": "shots/charms-week/w_sr_heavysnipermk2.webp?v=28d83b48d6",
      "shotKind": "3d",
-     "size": 228636
+     "size": 339784
     },
     {
-     "file": "b6c8b8777d802f4560b37d0a-w_sr_marksmanriflemk2.glb",
+     "file": "a5ef24932a24f1f7c24bf4e1-w_sr_marksmanriflemk2.glb",
      "name": "Marksman Rifle Mk II",
      "shot": "shots/charms-week/w_sr_marksmanriflemk2.webp?v=a349cf59e6",
      "shotKind": "3d",
-     "size": 277864
+     "size": 392144
     }
    ],
    "name": "Charms Week",
@@ -5288,39 +5288,39 @@
    "id": "crimson-skull-240",
    "models3d": [
     {
-     "file": "dfb606cda1a620d9506a6297-w_ar_carbinerifle.glb",
+     "file": "ef3984d0a50468ba02f29a28-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/crimson-skull-240/w_ar_carbinerifle.webp?v=e05621a588",
      "shotKind": "3d",
-     "size": 633908
+     "size": 778928
     },
     {
-     "file": "f8a118280e53dd0ae128849c-w_ar_specialcarbine.glb",
+     "file": "e17cc841f13dcaa7b108cddb-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/crimson-skull-240/w_ar_specialcarbine.webp?v=c8ed5b102e",
      "shotKind": "3d",
-     "size": 656032
+     "size": 743252
     },
     {
-     "file": "f3d1c233843c465297beb48a-w_pi_revolver.glb",
+     "file": "37f2ada170198a90e2406223-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/crimson-skull-240/w_pi_revolver.webp?v=1a555ce676",
      "shotKind": "3d",
-     "size": 541028
+     "size": 664956
     },
     {
-     "file": "71fb12932dda77522302596c-w_sb_minismg.glb",
+     "file": "88cf8e733bad40cad28d06d9-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/crimson-skull-240/w_sb_minismg.webp?v=a9c57e2f30",
      "shotKind": "3d",
-     "size": 464484
+     "size": 529292
     },
     {
-     "file": "9ae581324519c97c8f9b07d9-w_sg_assaultshotgun.glb",
+     "file": "cc9669d327f30488e54afc9d-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/crimson-skull-240/w_sg_assaultshotgun.webp?v=2419af21a9",
      "shotKind": "3d",
-     "size": 563604
+     "size": 596244
     }
    ],
    "name": "Crimson Skull 240",
@@ -5437,67 +5437,67 @@
    "id": "denim-240",
    "models3d": [
     {
-     "file": "acdab13954a43b1ce79c6520-w_ar_carbinerifle.glb",
+     "file": "f54eea9fad8e67607689fbf4-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/denim-240/w_ar_carbinerifle.webp?v=baa2925510",
      "shotKind": "3d",
-     "size": 182708
+     "size": 334152
     },
     {
-     "file": "a3deeb1910575b444fce0f30-w_ar_heavyrifleh.glb",
+     "file": "0712a25a7d6aa2490cd10a95-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
      "shot": "shots/denim-240/w_ar_heavyrifleh.webp?v=6c78be8566",
      "shotKind": "3d",
-     "size": 199536
+     "size": 351680
     },
     {
-     "file": "a4563b898c6c0d28f1646a82-w_ar_specialcarbine.glb",
+     "file": "c9c1f3d726f7e88515b62b51-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/denim-240/w_ar_specialcarbine.webp?v=e67f1a510a",
      "shotKind": "3d",
-     "size": 184968
+     "size": 351860
     },
     {
-     "file": "09b4856d261e6b57a549126f-w_ar_specialcarbinemk2.glb",
+     "file": "90c9e6553601e62bf453fa45-w_ar_specialcarbinemk2.glb",
      "name": "Special Carbine Mk II",
      "shot": "shots/denim-240/w_ar_specialcarbinemk2.webp?v=d85636c4ec",
      "shotKind": "3d",
-     "size": 190184
+     "size": 319448
     },
     {
-     "file": "e3bcdaf29b421dc244758ed2-w_mg_combatmgmk2.glb",
+     "file": "3007a8a7ebda5a8daf08fab6-w_mg_combatmgmk2.glb",
      "name": "Combat MG Mk II",
      "shot": "shots/denim-240/w_mg_combatmgmk2.webp?v=3de2f279e7",
      "shotKind": "3d",
-     "size": 202264
+     "size": 407972
     },
     {
-     "file": "0100401d1a0eac395a4ae5d5-w_pi_revolver.glb",
+     "file": "081a0b6f1383d0b70aaa2fda-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/denim-240/w_pi_revolver.webp?v=9ed5c3a6f5",
      "shotKind": "3d",
-     "size": 72952
+     "size": 115508
     },
     {
-     "file": "70e7e44fc635c0869e41f51a-w_sb_minismg.glb",
+     "file": "076c004b1aff06d22268878b-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/denim-240/w_sb_minismg.webp?v=f56c369291",
      "shotKind": "3d",
-     "size": 85376
+     "size": 145808
     },
     {
-     "file": "e51f5f5bb39a01358ea351b7-w_sg_assaultshotgun.glb",
+     "file": "891f7f172332faadabbb2613-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/denim-240/w_sg_assaultshotgun.webp?v=66747a995d",
      "shotKind": "3d",
-     "size": 102280
+     "size": 130220
     },
     {
-     "file": "ed9e14b9c7858af66f8a1e98-w_sg_heavyshotgun.glb",
+     "file": "9c9b419985e082c6437a140f-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/denim-240/w_sg_heavyshotgun.webp?v=6d8d38a6a4",
      "shotKind": "3d",
-     "size": 142652
+     "size": 254304
     }
    ],
    "name": "Denim 240",
@@ -5597,32 +5597,32 @@
    "id": "glamour-queen",
    "models3d": [
     {
-     "file": "5f3cb28fd8ce473dc21d06bf-w_ar_carbinerifle.glb",
+     "file": "b559b091986ce8d117748fae-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/glamour-queen/w_ar_carbinerifle.webp?v=c11f1ef6bd",
      "shotKind": "3d",
-     "size": 810780
+     "size": 1005624
     },
     {
-     "file": "ef6614277fe959b328400bcf-w_ar_specialcarbine.glb",
+     "file": "41f5ad6ba3c03b43911b74c2-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/glamour-queen/w_ar_specialcarbine.webp?v=d0e1c899c0",
      "shotKind": "3d",
-     "size": 881632
+     "size": 1122352
     },
     {
-     "file": "fa5552453e0cbda9f3559622-w_sb_minismg.glb",
+     "file": "dbbb589838f245f5f5389acb-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/glamour-queen/w_sb_minismg.webp?v=9bb6688e4f",
      "shotKind": "3d",
-     "size": 773392
+     "size": 889648
     },
     {
-     "file": "bea18e4e5a96963680019f2d-w_sg_assaultshotgun.glb",
+     "file": "5e1ae57d47da3d1ede76ea0f-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/glamour-queen/w_sg_assaultshotgun.webp?v=ee05871348",
      "shotKind": "3d",
-     "size": 889492
+     "size": 1124412
     }
    ],
    "name": "Glamour Queen",
@@ -5671,39 +5671,39 @@
    "id": "glow",
    "models3d": [
     {
-     "file": "6889cc15d83c90ccf5473623-w_ar_carbinerifle.glb",
+     "file": "1af80cd2c71c04645682e16f-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/glow/w_ar_carbinerifle.webp?v=096411a182",
      "shotKind": "3d",
-     "size": 448908
+     "size": 1059796
     },
     {
-     "file": "28fbe33ddd814ef17d0aca87-w_ar_specialcarbine.glb",
+     "file": "4df41ae30f37492be74f4837-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/glow/w_ar_specialcarbine.webp?v=d22d6f71dc",
      "shotKind": "3d",
-     "size": 307264
+     "size": 941312
     },
     {
-     "file": "08a5bab36b90ed3118c13dfd-w_pi_revolver.glb",
+     "file": "664b2985264b8cd4db569009-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/glow/w_pi_revolver.webp?v=47cb45e489",
      "shotKind": "3d",
-     "size": 187068
+     "size": 431996
     },
     {
-     "file": "3ce7112a293aaf48341c815c-w_sb_minismg.glb",
+     "file": "4a3d14d051a4f941cb64a3c6-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/glow/w_sb_minismg.webp?v=b54379c131",
      "shotKind": "3d",
-     "size": 247076
+     "size": 560984
     },
     {
-     "file": "d7ae50f997db6fd835f10bba-w_sg_assaultshotgun.glb",
+     "file": "24ec9a36ba660f01a7917ae4-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/glow/w_sg_assaultshotgun.webp?v=48913b74a7",
      "shotKind": "3d",
-     "size": 300468
+     "size": 845828
     }
    ],
    "name": "Glow",
@@ -5775,39 +5775,39 @@
    "id": "glow-black-sakura",
    "models3d": [
     {
-     "file": "ff0f6480c0d1464f1c3b7cd0-w_ar_carbinerifle.glb",
+     "file": "8e261efe64c81069328a7072-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/glow-black-sakura/w_ar_carbinerifle.webp?v=f46eb2f5eb",
      "shotKind": "3d",
-     "size": 1371684
+     "size": 2653560
     },
     {
-     "file": "fa420e8150a6f7803fccc1c5-w_ar_specialcarbine.glb",
+     "file": "ed0bc5e92352b74048ab6346-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/glow-black-sakura/w_ar_specialcarbine.webp?v=32c871b264",
      "shotKind": "3d",
-     "size": 1219100
+     "size": 2274784
     },
     {
-     "file": "0213f295402704df93a96964-w_pi_revolver.glb",
+     "file": "80a190fe96e215645fb08c6d-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/glow-black-sakura/w_pi_revolver.webp?v=172011f8a5",
      "shotKind": "3d",
-     "size": 853400
+     "size": 1558712
     },
     {
-     "file": "2640ffab6ba8991902d0c6c7-w_sb_minismg.glb",
+     "file": "fa9c1cf0991146ad627bbbde-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/glow-black-sakura/w_sb_minismg.webp?v=50ea6b7ae4",
      "shotKind": "3d",
-     "size": 975192
+     "size": 1742380
     },
     {
-     "file": "051eb583f6a1e50ac15aa8c1-w_sg_assaultshotgun.glb",
+     "file": "568715e1d4d115a70db844eb-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/glow-black-sakura/w_sg_assaultshotgun.webp?v=fe0316fcb6",
      "shotKind": "3d",
-     "size": 1450276
+     "size": 3728912
     }
    ],
    "name": "Glow Black Sakura",
@@ -5907,424 +5907,424 @@
    "id": "glow-darkweb",
    "models3d": [
     {
-     "file": "3cab39c952b2b3d508805797-w_ar_advancedrifle.glb",
+     "file": "ad355b49c89594528a7dbf17-w_ar_advancedrifle.glb",
      "name": "Advanced Rifle",
      "shot": "shots/glow-darkweb/w_ar_advancedrifle.webp?v=57684be77d",
      "shotKind": "3d",
-     "size": 192548
+     "size": 241564
     },
     {
-     "file": "367ca85cedb19835e6467a3c-w_ar_advancedrifle_luxe.glb",
+     "file": "49161cff025c29f3ab5646a2-w_ar_advancedrifle_luxe.glb",
      "name": "Advanced Rifle Luxe",
      "shot": "shots/glow-darkweb/w_ar_advancedrifle_luxe.webp?v=d6d6d64710",
      "shotKind": "3d",
-     "size": 163020
+     "size": 211748
     },
     {
-     "file": "37e53fa2b7f64940f8a90103-w_ar_assaultrifle.glb",
+     "file": "6a388afd0e2eeae08404d54c-w_ar_assaultrifle.glb",
      "name": "Assault Rifle",
      "shot": "shots/glow-darkweb/w_ar_assaultrifle.webp?v=21959aab7f",
      "shotKind": "3d",
-     "size": 670956
+     "size": 750612
     },
     {
-     "file": "0fb5f9b719f0faad8c072a0c-w_ar_assaultrifle_luxe.glb",
+     "file": "467827254b7130f6c7c099ea-w_ar_assaultrifle_luxe.glb",
      "name": "Assault Rifle Luxe",
      "shot": "shots/glow-darkweb/w_ar_assaultrifle_luxe.webp?v=faf1ff7aa4",
      "shotKind": "3d",
-     "size": 502348
+     "size": 581512
     },
     {
-     "file": "2563ba5ff956f29c81bc9a42-w_ar_bullpuprifle.glb",
+     "file": "e3f3375827384ef5ab01d9ee-w_ar_bullpuprifle.glb",
      "name": "Bullpup Rifle",
      "shot": "shots/glow-darkweb/w_ar_bullpuprifle.webp?v=8064866dd0",
      "shotKind": "3d",
-     "size": 308236
+     "size": 400932
     },
     {
-     "file": "dfdb803ea3abcfc96d414d62-w_ar_bullpuprifle_luxe.glb",
+     "file": "ae20ed1af45d1bcd8dde83ce-w_ar_bullpuprifle_luxe.glb",
      "name": "Bullpup Rifle Luxe",
      "shot": "shots/glow-darkweb/w_ar_bullpuprifle_luxe.webp?v=c38d72d3be",
      "shotKind": "3d",
-     "size": 304028
+     "size": 392916
     },
     {
-     "file": "e9eb52ada941b9f756e09779-w_ar_carbinerifle.glb",
+     "file": "432aeecf8b229c668fba8360-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/glow-darkweb/w_ar_carbinerifle.webp?v=c21536f09f",
      "shotKind": "3d",
-     "size": 417976
+     "size": 567472
     },
     {
-     "file": "8542d460d3c0defcc008f69e-w_ar_carbinerifle_luxe.glb",
+     "file": "a7f87ba01f21d5b037b770d6-w_ar_carbinerifle_luxe.glb",
      "name": "Carbine Rifle Luxe",
      "shot": "shots/glow-darkweb/w_ar_carbinerifle_luxe.webp?v=3d6331ef40",
      "shotKind": "3d",
-     "size": 435108
+     "size": 582928
     },
     {
-     "file": "bd68a012b4eaf450ed9d584d-w_ar_musket.glb",
+     "file": "eaea4a00ed666c7aa90e4ced-w_ar_musket.glb",
      "name": "Musket",
      "shot": "shots/glow-darkweb/w_ar_musket.webp?v=ecb3788a8d",
      "shotKind": "3d",
-     "size": 198784
+     "size": 262016
     },
     {
-     "file": "c1b2630238b813e985e2b2e8-w_ar_railgun.glb",
+     "file": "394a2db1a75f8acddf2295af-w_ar_railgun.glb",
      "name": "Railgun",
      "shot": "shots/glow-darkweb/w_ar_railgun.webp?v=906a4e5c89",
      "shotKind": "3d",
-     "size": 222656
+     "size": 314892
     },
     {
-     "file": "ac62ac317466cbd1a3f0eaa2-w_ar_specialcarbine.glb",
+     "file": "3818311e3db77935208eae03-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/glow-darkweb/w_ar_specialcarbine.webp?v=eca9de7dbe",
      "shotKind": "3d",
-     "size": 254552
+     "size": 349660
     },
     {
-     "file": "05727c02c8046aacd02da94b-w_ar_specialcarbine_luxe.glb",
+     "file": "d71a0003885f0ed258630f08-w_ar_specialcarbine_luxe.glb",
      "name": "Special Carbine Luxe",
      "shot": "shots/glow-darkweb/w_ar_specialcarbine_luxe.webp?v=9b8ecb1837",
      "shotKind": "3d",
-     "size": 230304
+     "size": 324608
     },
     {
-     "file": "19f0d0112c391fa55e358a40-w_lr_firework.glb",
+     "file": "dabd4dcc2a4cf5392c992d6e-w_lr_firework.glb",
      "name": "Firework Launcher",
      "shot": "shots/glow-darkweb/w_lr_firework.webp?v=c4ce9cb92a",
      "shotKind": "3d",
-     "size": 296240
+     "size": 344588
     },
     {
-     "file": "9943182fe4213b56cd13de68-w_lr_grenadelauncher.glb",
+     "file": "6f04a6af6cd6892d181fc6ca-w_lr_grenadelauncher.glb",
      "name": "Grenade Launcher",
      "shot": "shots/glow-darkweb/w_lr_grenadelauncher.webp?v=14579188b0",
      "shotKind": "3d",
-     "size": 221076
+     "size": 342764
     },
     {
-     "file": "40cb5e4c54b19ec882ad73ea-w_lr_homing.glb",
+     "file": "c2fad2130c9f918c450fb99c-w_lr_homing.glb",
      "name": "Homing Launcher",
      "shot": "shots/glow-darkweb/w_lr_homing.webp?v=364b90417c",
      "shotKind": "3d",
-     "size": 248004
+     "size": 409216
     },
     {
-     "file": "73d57f0352f1e5e0ea5f2522-w_lr_rpg.glb",
+     "file": "f18e176dff5efb09a69d956f-w_lr_rpg.glb",
      "name": "RPG",
      "shot": "shots/glow-darkweb/w_lr_rpg.webp?v=ec7327b4dd",
      "shotKind": "3d",
-     "size": 384164
+     "size": 467604
     },
     {
-     "file": "95615c16ad5dfbf086b0dbcf-w_mg_combatmg.glb",
+     "file": "1dadd7258be9bb8b55a5b7ae-w_mg_combatmg.glb",
      "name": "Combat MG",
      "shot": "shots/glow-darkweb/w_mg_combatmg.webp?v=75c1873030",
      "shotKind": "3d",
-     "size": 451152
+     "size": 612848
     },
     {
-     "file": "5940f5a345da5573a9977f13-w_mg_combatmg_luxe.glb",
+     "file": "2a18d8a03472b69487a27287-w_mg_combatmg_luxe.glb",
      "name": "Combat MG Luxe",
      "shot": "shots/glow-darkweb/w_mg_combatmg_luxe.webp?v=462ee06e8f",
      "shotKind": "3d",
-     "size": 357100
+     "size": 507868
     },
     {
-     "file": "399a7e0d084d01c40d2ac40c-w_mg_mg.glb",
+     "file": "3ec0877798a61f031ad97235-w_mg_mg.glb",
      "name": "MG",
      "shot": "shots/glow-darkweb/w_mg_mg.webp?v=9b260b2929",
      "shotKind": "3d",
-     "size": 438732
+     "size": 622936
     },
     {
-     "file": "df394dc318d9101940f2abe6-w_mg_mg_luxe.glb",
+     "file": "5caa6fa214b516dfd4a11144-w_mg_mg_luxe.glb",
      "name": "MG Luxe",
      "shot": "shots/glow-darkweb/w_mg_mg_luxe.webp?v=f87b535052",
      "shotKind": "3d",
-     "size": 482740
+     "size": 661544
     },
     {
-     "file": "bf4c057f36414b8b033b4563-w_mg_minigun.glb",
+     "file": "b534de3e9262b3db019b883b-w_mg_minigun.glb",
      "name": "Minigun",
      "shot": "shots/glow-darkweb/w_mg_minigun.webp?v=add9e3960c",
      "shotKind": "3d",
-     "size": 292880
+     "size": 371752
     },
     {
-     "file": "47c68c0ac5cc39151ef3b26b-w_pi_appistol.glb",
+     "file": "36ff4842b9b3da95ed093167-w_pi_appistol.glb",
      "name": "AP Pistol",
      "shot": "shots/glow-darkweb/w_pi_appistol.webp?v=e1f76ffee1",
      "shotKind": "3d",
-     "size": 379388
+     "size": 441628
     },
     {
-     "file": "1095d102f0d3984fe2efbd14-w_pi_appistol_luxe.glb",
+     "file": "47a95e37bddecde63455b256-w_pi_appistol_luxe.glb",
      "name": "AP Pistol Luxe",
      "shot": "shots/glow-darkweb/w_pi_appistol_luxe.webp?v=e41921265a",
      "shotKind": "3d",
-     "size": 274760
+     "size": 335548
     },
     {
-     "file": "2710b19cb407bd8e008c5747-w_pi_combatpistol.glb",
+     "file": "2cbe5779e2153eeb460731ed-w_pi_combatpistol.glb",
      "name": "Combat Pistol",
      "shot": "shots/glow-darkweb/w_pi_combatpistol.webp?v=78ff94de87",
      "shotKind": "3d",
-     "size": 330752
+     "size": 359512
     },
     {
-     "file": "8bf4ae2e22e04d84e0420bb9-w_pi_combatpistol_luxe.glb",
+     "file": "4b99747e142c81ed3992f331-w_pi_combatpistol_luxe.glb",
      "name": "Combat Pistol Luxe",
      "shot": "shots/glow-darkweb/w_pi_combatpistol_luxe.webp?v=64036b33d0",
      "shotKind": "3d",
-     "size": 231820
+     "size": 260104
     },
     {
-     "file": "4ef848eeede532913b4cb688-w_pi_flaregun.glb",
+     "file": "59b91128fe18929d0f64a981-w_pi_flaregun.glb",
      "name": "Flare Gun",
      "shot": "shots/glow-darkweb/w_pi_flaregun.webp?v=875a0e68ad",
      "shotKind": "3d",
-     "size": 100240
+     "size": 124072
     },
     {
-     "file": "4908ad723c18c03a185c910e-w_pi_heavypistol.glb",
+     "file": "7f06caea7aee96e15cd60b6d-w_pi_heavypistol.glb",
      "name": "Heavy Pistol",
      "shot": "shots/glow-darkweb/w_pi_heavypistol.webp?v=3386ecc1e8",
      "shotKind": "3d",
-     "size": 369880
+     "size": 415684
     },
     {
-     "file": "693ee2fc760c45a45ef25a4a-w_pi_heavypistol_luxe.glb",
+     "file": "c21f9c3d5ae88792b85f79a3-w_pi_heavypistol_luxe.glb",
      "name": "Heavy Pistol Luxe",
      "shot": "shots/glow-darkweb/w_pi_heavypistol_luxe.webp?v=3319c7dd05",
      "shotKind": "3d",
-     "size": 328240
+     "size": 373996
     },
     {
-     "file": "643e25d22572e219072f9a07-w_pi_pistol.glb",
+     "file": "24c036279b73e71705b71ea0-w_pi_pistol.glb",
      "name": "Pistol",
      "shot": "shots/glow-darkweb/w_pi_pistol.webp?v=5ac4f26f30",
      "shotKind": "3d",
-     "size": 407644
+     "size": 454944
     },
     {
-     "file": "5b4e2f04d361dee01011a83c-w_pi_pistol50.glb",
+     "file": "84325795bf36c9ac7c9416bf-w_pi_pistol50.glb",
      "name": "Pistol .50",
      "shot": "shots/glow-darkweb/w_pi_pistol50.webp?v=033d300d60",
      "shotKind": "3d",
-     "size": 323796
+     "size": 380328
     },
     {
-     "file": "6eb0d23abcbf61769c8e68d3-w_pi_pistol50_luxe.glb",
+     "file": "2b53ebaaed2746cecdc1ea5d-w_pi_pistol50_luxe.glb",
      "name": "Pistol .50 Luxe",
      "shot": "shots/glow-darkweb/w_pi_pistol50_luxe.webp?v=586ab8daa1",
      "shotKind": "3d",
-     "size": 303092
+     "size": 353904
     },
     {
-     "file": "2899e9b984797baaf43c26c4-w_pi_pistol_luxe.glb",
+     "file": "c8287f75c393f0e212d297c8-w_pi_pistol_luxe.glb",
      "name": "Pistol Luxe",
      "shot": "shots/glow-darkweb/w_pi_pistol_luxe.webp?v=6326c64606",
      "shotKind": "3d",
-     "size": 365492
+     "size": 412108
     },
     {
-     "file": "757657e94e441b326f6a0566-w_pi_revolver.glb",
+     "file": "2028571a320de0d511380da3-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/glow-darkweb/w_pi_revolver.webp?v=4df00c00fa",
      "shotKind": "3d",
-     "size": 306632
+     "size": 350468
     },
     {
-     "file": "a7418d232f366f53f4e7b675-w_pi_singleshot.glb",
+     "file": "cae3a0e346966e2d867e7930-w_pi_singleshot.glb",
      "name": "Compact Grenade Launcher",
      "shot": "shots/glow-darkweb/w_pi_singleshot.webp?v=73ab28a6e7",
      "shotKind": "3d",
-     "size": 261016
+     "size": 308496
     },
     {
-     "file": "8bd18a74249f906c4b01f305-w_pi_sns_pistol.glb",
+     "file": "9976791833759377208fc7a7-w_pi_sns_pistol.glb",
      "name": "SNS Pistol",
      "shot": "shots/glow-darkweb/w_pi_sns_pistol.webp?v=6987b7c481",
      "shotKind": "3d",
-     "size": 431664
+     "size": 465792
     },
     {
-     "file": "32f478c346b8a87d34c2d50e-w_pi_sns_pistol_luxe.glb",
+     "file": "a40c452dd6f6daf040df3ebb-w_pi_sns_pistol_luxe.glb",
      "name": "SNS Pistol Luxe",
      "shot": "shots/glow-darkweb/w_pi_sns_pistol_luxe.webp?v=74c90c31a3",
      "shotKind": "3d",
-     "size": 262948
+     "size": 296364
     },
     {
-     "file": "22e83d0d178870693db496c2-w_pi_stungun.glb",
+     "file": "4321e97aa8d92e756e4751a3-w_pi_stungun.glb",
      "name": "Stun Gun",
      "shot": "shots/glow-darkweb/w_pi_stungun.webp?v=0805eda991",
      "shotKind": "3d",
-     "size": 238596
+     "size": 256192
     },
     {
-     "file": "75d4d437b89f40f61e19704d-w_pi_vintage_pistol.glb",
+     "file": "7fd61ef07f8e202f2842842f-w_pi_vintage_pistol.glb",
      "name": "Vintage Pistol",
      "shot": "shots/glow-darkweb/w_pi_vintage_pistol.webp?v=d51df723ef",
      "shotKind": "3d",
-     "size": 212416
+     "size": 245668
     },
     {
-     "file": "e764bd31ac598ca1e26601ba-w_sb_assaultsmg.glb",
+     "file": "dfc4bc8a2a548ec79a6a1527-w_sb_assaultsmg.glb",
      "name": "Assault SMG",
      "shot": "shots/glow-darkweb/w_sb_assaultsmg.webp?v=e3890cfc0b",
      "shotKind": "3d",
-     "size": 397124
+     "size": 485460
     },
     {
-     "file": "3f95d330aba65db8313afac5-w_sb_assaultsmg_luxe.glb",
+     "file": "17a073d90c9ef247d57006a4-w_sb_assaultsmg_luxe.glb",
      "name": "Assault SMG Luxe",
      "shot": "shots/glow-darkweb/w_sb_assaultsmg_luxe.webp?v=7db56b969b",
      "shotKind": "3d",
-     "size": 356876
+     "size": 445308
     },
     {
-     "file": "5feffc7e7ad3652b5b509231-w_sb_compactsmg.glb",
+     "file": "9dfdd84cb5c1d83cbc84ca4b-w_sb_compactsmg.glb",
      "name": "Compact SMG",
      "shot": "shots/glow-darkweb/w_sb_compactsmg.webp?v=671a45989b",
      "shotKind": "3d",
-     "size": 348696
+     "size": 453052
     },
     {
-     "file": "1d74b6d1487b9b282c1ed0ed-w_sb_gusenberg.glb",
+     "file": "6044847cd498bd3389bce860-w_sb_gusenberg.glb",
      "name": "Gusenberg Sweeper",
      "shot": "shots/glow-darkweb/w_sb_gusenberg.webp?v=f8a44bda41",
      "shotKind": "3d",
-     "size": 267488
+     "size": 353124
     },
     {
-     "file": "14b8b1b7b8ff3845559aaf34-w_sb_microsmg.glb",
+     "file": "f0f65f81d610f6d190ee7771-w_sb_microsmg.glb",
      "name": "Micro SMG",
      "shot": "shots/glow-darkweb/w_sb_microsmg.webp?v=e5ae4d0956",
      "shotKind": "3d",
-     "size": 357256
+     "size": 426372
     },
     {
-     "file": "81544024651805b1bc24dc54-w_sb_microsmg_luxe.glb",
+     "file": "e7ba061f3ca4f57658790225-w_sb_microsmg_luxe.glb",
      "name": "Micro SMG Luxe",
      "shot": "shots/glow-darkweb/w_sb_microsmg_luxe.webp?v=6818e0f1ea",
      "shotKind": "3d",
-     "size": 266808
+     "size": 330164
     },
     {
-     "file": "1a2250d45111f8fa92f17dd1-w_sb_minismg.glb",
+     "file": "81782e3f2cfa73065721d067-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/glow-darkweb/w_sb_minismg.webp?v=7019745250",
      "shotKind": "3d",
-     "size": 512904
+     "size": 541072
     },
     {
-     "file": "d5eb61f949c8e5f1697ebc36-w_sb_pdw.glb",
+     "file": "4531143b3fa11a5ba41c291a-w_sb_pdw.glb",
      "name": "Combat PDW",
      "shot": "shots/glow-darkweb/w_sb_pdw.webp?v=e84df71057",
      "shotKind": "3d",
-     "size": 250952
+     "size": 343932
     },
     {
-     "file": "746d478b194a14448e294e0a-w_sb_smg.glb",
+     "file": "52af598a04ab1e39ec60faef-w_sb_smg.glb",
      "name": "SMG",
      "shot": "shots/glow-darkweb/w_sb_smg.webp?v=08f755e10a",
      "shotKind": "3d",
-     "size": 399900
+     "size": 488152
     },
     {
-     "file": "b27321ae8d32148935e888b6-w_sb_smg_luxe.glb",
+     "file": "a4d7176f6533c74d48a88911-w_sb_smg_luxe.glb",
      "name": "SMG Luxe",
      "shot": "shots/glow-darkweb/w_sb_smg_luxe.webp?v=cf937322ee",
      "shotKind": "3d",
-     "size": 366464
+     "size": 454068
     },
     {
-     "file": "8e522b63fe541b82299286c2-w_sg_assaultshotgun.glb",
+     "file": "8fdc4a64ebe169dd659aa28b-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/glow-darkweb/w_sg_assaultshotgun.webp?v=449e2f2d7f",
      "shotKind": "3d",
-     "size": 437448
+     "size": 576880
     },
     {
-     "file": "93bf02080849f5670e5d4279-w_sg_bullpupshotgun.glb",
+     "file": "c199eae956d410623a07aca5-w_sg_bullpupshotgun.glb",
      "name": "Bullpup Shotgun",
      "shot": "shots/glow-darkweb/w_sg_bullpupshotgun.webp?v=d31839e8e2",
      "shotKind": "3d",
-     "size": 224496
+     "size": 341488
     },
     {
-     "file": "ae2b783f9d2d315458e57c0a-w_sg_heavyshotgun.glb",
+     "file": "2d481fed10c3415ce9a3b658-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/glow-darkweb/w_sg_heavyshotgun.webp?v=9605bc4e34",
      "shotKind": "3d",
-     "size": 391508
+     "size": 510360
     },
     {
-     "file": "5770c2e0f1e4260426c150cf-w_sg_pumpshotgun.glb",
+     "file": "a4f681ae2ede871617a3b867-w_sg_pumpshotgun.glb",
      "name": "Pump Shotgun",
      "shot": "shots/glow-darkweb/w_sg_pumpshotgun.webp?v=7c6042320f",
      "shotKind": "3d",
-     "size": 532892
+     "size": 586404
     },
     {
-     "file": "5d69b596daaa94527650d47c-w_sg_pumpshotgun_luxe.glb",
+     "file": "cc00802ac90ec916673f779c-w_sg_pumpshotgun_luxe.glb",
      "name": "Pump Shotgun Luxe",
      "shot": "shots/glow-darkweb/w_sg_pumpshotgun_luxe.webp?v=e5563f5a21",
      "shotKind": "3d",
-     "size": 415692
+     "size": 467968
     },
     {
-     "file": "a036dc9d036e0b456ae8033d-w_sg_sawnoff.glb",
+     "file": "57a6460a700325ec8db3bc7e-w_sg_sawnoff.glb",
      "name": "Sawed-Off Shotgun",
      "shot": "shots/glow-darkweb/w_sg_sawnoff.webp?v=cd0b123e4d",
      "shotKind": "3d",
-     "size": 344944
+     "size": 386464
     },
     {
-     "file": "5b6f3f5f9a99ef6deda3fc13-w_sg_sawnoff_luxe.glb",
+     "file": "0e38c91754f634a8d1dab9a7-w_sg_sawnoff_luxe.glb",
      "name": "Sawed-Off Shotgun Luxe",
      "shot": "shots/glow-darkweb/w_sg_sawnoff_luxe.webp?v=1611d33e5a",
      "shotKind": "3d",
-     "size": 244684
+     "size": 285324
     },
     {
-     "file": "e7be676028574bab6795e89d-w_sr_heavysniper.glb",
+     "file": "b0d1e8577f4db193b0cc6cfd-w_sr_heavysniper.glb",
      "name": "Heavy Sniper",
      "shot": "shots/glow-darkweb/w_sr_heavysniper.webp?v=ade189af71",
      "shotKind": "3d",
-     "size": 223968
+     "size": 294424
     },
     {
-     "file": "7cb0fb561ac2f4d0497893c5-w_sr_marksmanrifle.glb",
+     "file": "17d6265287b54d53839dd7ab-w_sr_marksmanrifle.glb",
      "name": "Marksman Rifle",
      "shot": "shots/glow-darkweb/w_sr_marksmanrifle.webp?v=70d948e7a9",
      "shotKind": "3d",
-     "size": 435484
+     "size": 539060
     },
     {
-     "file": "3a92b08c6f22f21ea1669e82-w_sr_marksmanrifle_luxe.glb",
+     "file": "039c0fc48ab0bb2687537af4-w_sr_marksmanrifle_luxe.glb",
      "name": "Marksman Rifle Luxe",
      "shot": "shots/glow-darkweb/w_sr_marksmanrifle_luxe.webp?v=d3770e5e9e",
      "shotKind": "3d",
-     "size": 355360
+     "size": 457668
     },
     {
-     "file": "9a327c3b8bf24742e973b0ad-w_sr_sniperrifle.glb",
+     "file": "ad111ec818f31828b2ad8f7e-w_sr_sniperrifle.glb",
      "name": "Sniper Rifle",
      "shot": "shots/glow-darkweb/w_sr_sniperrifle.webp?v=babb3a292d",
      "shotKind": "3d",
-     "size": 277608
+     "size": 404812
     },
     {
-     "file": "7f6284f412f993bbeee8d988-w_sr_sniperrifle_luxe.glb",
+     "file": "0bcdcddb6a60ead544d569a8-w_sr_sniperrifle_luxe.glb",
      "name": "Sniper Rifle Luxe",
      "shot": "shots/glow-darkweb/w_sr_sniperrifle_luxe.webp?v=2817fbd3ca",
      "shotKind": "3d",
-     "size": 205644
+     "size": 328656
     }
    ],
    "name": "Glow Darkweb",
@@ -6471,25 +6471,25 @@
    "id": "graff-bloody-tears-240",
    "models3d": [
     {
-     "file": "0a4931b6f8740ca2b2b0d05a-w_ar_carbinerifle.glb",
+     "file": "054c276a0470dd83e093df52-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/graff-bloody-tears-240/w_ar_carbinerifle.webp?v=604cb1e806",
      "shotKind": "3d",
-     "size": 310920
+     "size": 452928
     },
     {
-     "file": "0728ff4cef04b0a8ba2ba43d-w_ar_specialcarbine.glb",
+     "file": "cf7b6995636db7897572171c-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/graff-bloody-tears-240/w_ar_specialcarbine.webp?v=1e5add8284",
      "shotKind": "3d",
-     "size": 241872
+     "size": 278408
     },
     {
-     "file": "232f1c4774fedecae86ad47f-w_sb_minismg.glb",
+     "file": "cece1db846f0c46060c51a65-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/graff-bloody-tears-240/w_sb_minismg.webp?v=f80be74eed",
      "shotKind": "3d",
-     "size": 258372
+     "size": 287088
     }
    ],
    "name": "Graff Bloody Tears 240",
@@ -6555,39 +6555,39 @@
    "id": "graffiti-play-black",
    "models3d": [
     {
-     "file": "09c4a23fe22bee109b0de2a4-w_ar_carbinerifle.glb",
+     "file": "664cd7656742030e6ee40235-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/graffiti-play-black/w_ar_carbinerifle.webp?v=4de4ae76cf",
      "shotKind": "3d",
-     "size": 541984
+     "size": 686220
     },
     {
-     "file": "6ae717a08778d4b8d4917e3f-w_ar_specialcarbine.glb",
+     "file": "0d910ee9925e6aed3819000c-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/graffiti-play-black/w_ar_specialcarbine.webp?v=a32c5618c8",
      "shotKind": "3d",
-     "size": 758360
+     "size": 794936
     },
     {
-     "file": "67bc406901e2cfeab43e87c1-w_pi_revolver.glb",
+     "file": "f112be2a9b3ff56a15cafc0f-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/graffiti-play-black/w_pi_revolver.webp?v=3a1228ea26",
      "shotKind": "3d",
-     "size": 393048
+     "size": 484228
     },
     {
-     "file": "4f81267728577eeb737acb23-w_sb_minismg.glb",
+     "file": "6e8b668d576ff43809661bef-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/graffiti-play-black/w_sb_minismg.webp?v=e68e1a54c7",
      "shotKind": "3d",
-     "size": 376084
+     "size": 404264
     },
     {
-     "file": "11160a71ed38d2b1e73ae3eb-w_sg_assaultshotgun.glb",
+     "file": "e61e23dcb5f0fb977f1223db-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/graffiti-play-black/w_sg_assaultshotgun.webp?v=69c204467d",
      "shotKind": "3d",
-     "size": 746936
+     "size": 775352
     }
    ],
    "name": "Graffiti Play Black",
@@ -6688,60 +6688,60 @@
    "id": "halloween-240",
    "models3d": [
     {
-     "file": "ecad387d388b061373ee4c66-w_ar_carbinerifle.glb",
+     "file": "56ede7fa1fc54266d7067ea8-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/halloween-240/w_ar_carbinerifle.webp?v=b233d37db2",
      "shotKind": "3d",
-     "size": 297372
+     "size": 510508
     },
     {
-     "file": "676b33e47341d676eab641fe-w_ar_heavyrifleh.glb",
+     "file": "adfaf1f1a23721407c075f58-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
      "shot": "shots/halloween-240/w_ar_heavyrifleh.webp?v=daa9a944ae",
      "shotKind": "3d",
-     "size": 247744
+     "size": 425260
     },
     {
-     "file": "93ddb4ba5d0b35cde5364142-w_ar_specialcarbine.glb",
+     "file": "38516c8b637a084ee06da970-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/halloween-240/w_ar_specialcarbine.webp?v=454ef14a83",
      "shotKind": "3d",
-     "size": 435304
+     "size": 736556
     },
     {
-     "file": "2fd334b070c7611318bf6c35-w_mg_combatmgmk2.glb",
+     "file": "6a0f3d1b1491e5b22c3e17b0-w_mg_combatmgmk2.glb",
      "name": "Combat MG Mk II",
      "shot": "shots/halloween-240/w_mg_combatmgmk2.webp?v=1a24ed3c6e",
      "shotKind": "3d",
-     "size": 382088
+     "size": 797344
     },
     {
-     "file": "b658ba2cf8b0484a5f0a663d-w_pi_revolver.glb",
+     "file": "b61bcd4c1453a1792408bf2b-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/halloween-240/w_pi_revolver.webp?v=3bc65d0520",
      "shotKind": "3d",
-     "size": 227424
+     "size": 486472
     },
     {
-     "file": "ee27f2dd992282803202179c-w_sb_minismg.glb",
+     "file": "be0d5cd4b74371f812d7f39c-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/halloween-240/w_sb_minismg.webp?v=a9c2426926",
      "shotKind": "3d",
-     "size": 139036
+     "size": 271796
     },
     {
-     "file": "c3615f32f9f3f4e495f48753-w_sg_assaultshotgun.glb",
+     "file": "a5762a5da38bb72802f32b58-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/halloween-240/w_sg_assaultshotgun.webp?v=5eb3226fd9",
      "shotKind": "3d",
-     "size": 310240
+     "size": 625880
     },
     {
-     "file": "eefbd66dbcf6fd4e5b54471e-w_sg_heavyshotgun.glb",
+     "file": "be4bbf1d65da96e7f2319193-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/halloween-240/w_sg_heavyshotgun.webp?v=2618c7dd95",
      "shotKind": "3d",
-     "size": 310240
+     "size": 625880
     }
    ],
    "name": "Halloween 240",
@@ -6841,39 +6841,39 @@
    "id": "kai-dragon",
    "models3d": [
     {
-     "file": "d4189d4fbdbcff753da8ee83-w_ar_carbinerifle.glb",
+     "file": "8080f0d7c602b0b6cc2a51bc-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/kai-dragon/w_ar_carbinerifle.webp?v=bab1a28d93",
      "shotKind": "3d",
-     "size": 636100
+     "size": 1082776
     },
     {
-     "file": "77b184ec4b4e9a7334f4c555-w_ar_specialcarbine.glb",
+     "file": "0794833c4729f5aa2ee82124-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/kai-dragon/w_ar_specialcarbine.webp?v=9567e0bc5d",
      "shotKind": "3d",
-     "size": 800088
+     "size": 1235440
     },
     {
-     "file": "7d56ccfdd043e0c27874a27e-w_pi_revolver.glb",
+     "file": "6e04ad4c16f3d3ba1525a657-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/kai-dragon/w_pi_revolver.webp?v=49d6fae488",
      "shotKind": "3d",
-     "size": 650956
+     "size": 1018224
     },
     {
-     "file": "d478427e68a6a8d7f5ed127d-w_sb_minismg.glb",
+     "file": "ffe54a3127f301d27cb71eef-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/kai-dragon/w_sb_minismg.webp?v=92f067f3c6",
      "shotKind": "3d",
-     "size": 602024
+     "size": 950152
     },
     {
-     "file": "8926008aaed1f1d1a845800c-w_sg_assaultshotgun.glb",
+     "file": "f864932a476a1f5f9a9957c4-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/kai-dragon/w_sg_assaultshotgun.webp?v=a234cd96b8",
      "shotKind": "3d",
-     "size": 620040
+     "size": 1035368
     }
    ],
    "name": "Kai Dragon",
@@ -6921,39 +6921,39 @@
    "id": "kai-dragon-v2",
    "models3d": [
     {
-     "file": "4c1424af2d3dc09ebc0e504d-w_ar_carbinerifle.glb",
+     "file": "f863df8e056bf8aa2414fdbf-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/kai-dragon-v2/w_ar_carbinerifle.webp?v=53fc640da2",
      "shotKind": "3d",
-     "size": 776948
+     "size": 1132212
     },
     {
-     "file": "1ab1927faee9f2d9914efbce-w_ar_specialcarbine.glb",
+     "file": "b3c1145694ec524c47005997-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/kai-dragon-v2/w_ar_specialcarbine.webp?v=2d8546118d",
      "shotKind": "3d",
-     "size": 581012
+     "size": 1062928
     },
     {
-     "file": "1c1bdffcab8a514813e9ba83-w_pi_revolver.glb",
+     "file": "9b0ef60dbd255f8b1950ade9-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/kai-dragon-v2/w_pi_revolver.webp?v=8497cde700",
      "shotKind": "3d",
-     "size": 426484
+     "size": 704900
     },
     {
-     "file": "48ea0871c1ccb97668e0ed9d-w_sb_minismg.glb",
+     "file": "b9a4c277f6ec9cd25ceaa17a-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/kai-dragon-v2/w_sb_minismg.webp?v=bdf2f6f798",
      "shotKind": "3d",
-     "size": 454232
+     "size": 598552
     },
     {
-     "file": "75531628ff960ed2ef6139ed-w_sg_assaultshotgun.glb",
+     "file": "a748edbe6e00e4aa7a15ef12-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/kai-dragon-v2/w_sg_assaultshotgun.webp?v=82fcb49e54",
      "shotKind": "3d",
-     "size": 827236
+     "size": 1137916
     }
    ],
    "name": "Kai Dragon v2",
@@ -7020,39 +7020,39 @@
    "id": "kai-gradient",
    "models3d": [
     {
-     "file": "fec684cb37fe514fac9352e6-w_ar_carbinerifle.glb",
+     "file": "a007438e5405988c61bda2b6-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/kai-gradient/w_ar_carbinerifle.webp?v=a219db3e7a",
      "shotKind": "3d",
-     "size": 401312
+     "size": 694048
     },
     {
-     "file": "be4fd883525473acbd2001f7-w_ar_specialcarbine.glb",
+     "file": "bf30858e71909a790cffca77-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/kai-gradient/w_ar_specialcarbine.webp?v=23c893cbce",
      "shotKind": "3d",
-     "size": 321536
+     "size": 481984
     },
     {
-     "file": "b6df972436c261ace216197e-w_pi_revolver.glb",
+     "file": "17372d4dc2244998704bfd47-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/kai-gradient/w_pi_revolver.webp?v=a2364a93f1",
      "shotKind": "3d",
-     "size": 223920
+     "size": 359312
     },
     {
-     "file": "25f6a0b848e4945a01bdfbf2-w_sb_minismg.glb",
+     "file": "775e624248132dcb6ed453fb-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/kai-gradient/w_sb_minismg.webp?v=d393d57619",
      "shotKind": "3d",
-     "size": 243988
+     "size": 302076
     },
     {
-     "file": "c24be367a13c479b9f753057-w_sg_assaultshotgun.glb",
+     "file": "16dfd31de8469ab27d3bb5c6-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/kai-gradient/w_sg_assaultshotgun.webp?v=a88d692d15",
      "shotKind": "3d",
-     "size": 329592
+     "size": 496168
     }
    ],
    "name": "Kai Gradient",
@@ -7101,39 +7101,39 @@
    "id": "kai-lipstick",
    "models3d": [
     {
-     "file": "92c5ea0764eb8a1e4ea6baec-w_ar_carbinerifle.glb",
+     "file": "a314b272166a13a74e3c79fa-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/kai-lipstick/w_ar_carbinerifle.webp?v=67b0718bce",
      "shotKind": "3d",
-     "size": 369856
+     "size": 428408
     },
     {
-     "file": "a1d902130e80c61f145444fc-w_ar_specialcarbine.glb",
+     "file": "722b65432c6a1f754af04978-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/kai-lipstick/w_ar_specialcarbine.webp?v=fe4a5961fe",
      "shotKind": "3d",
-     "size": 399000
+     "size": 447424
     },
     {
-     "file": "2f04fbf73b550cd222d6ae57-w_pi_revolver.glb",
+     "file": "cb3b346c6f990e988190d661-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/kai-lipstick/w_pi_revolver.webp?v=67a4e797bd",
      "shotKind": "3d",
-     "size": 186872
+     "size": 230740
     },
     {
-     "file": "1febbff2317073210a9abce2-w_sb_minismg.glb",
+     "file": "99d8e1e4adc87129cfb66e10-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/kai-lipstick/w_sb_minismg.webp?v=45f7f8d94c",
      "shotKind": "3d",
-     "size": 362468
+     "size": 402540
     },
     {
-     "file": "019c3dee821b284f3a9ae822-w_sg_assaultshotgun.glb",
+     "file": "76858b5eaf5be2fac6ea3541-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/kai-lipstick/w_sg_assaultshotgun.webp?v=a936e872f0",
      "shotKind": "3d",
-     "size": 411756
+     "size": 452096
     }
    ],
    "name": "Kai Lipstick",
@@ -7198,39 +7198,39 @@
    "id": "killa-black-eyes",
    "models3d": [
     {
-     "file": "13b76fad0089fb8b1926a22c-w_ar_carbinerifle.glb",
+     "file": "e03d839f06c870d69ea57da4-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/killa-black-eyes/w_ar_carbinerifle.webp?v=4d54749493",
      "shotKind": "3d",
-     "size": 624540
+     "size": 725772
     },
     {
-     "file": "dc8c28a0147dabf312e6ee64-w_ar_specialcarbine.glb",
+     "file": "e41d9df41f4e796aa85c9166-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/killa-black-eyes/w_ar_specialcarbine.webp?v=0ce9d5e2cc",
      "shotKind": "3d",
-     "size": 692160
+     "size": 892760
     },
     {
-     "file": "54e685413eb9b25e6c3fe309-w_pi_revolver.glb",
+     "file": "632ecda328624eb81d26f5c3-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/killa-black-eyes/w_pi_revolver.webp?v=9da0cafbe9",
      "shotKind": "3d",
-     "size": 754380
+     "size": 1649472
     },
     {
-     "file": "07a00ee5afa895e2fabb3062-w_sb_minismg.glb",
+     "file": "a40b385d5ad0fcf52dc325be-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/killa-black-eyes/w_sb_minismg.webp?v=99969704a3",
      "shotKind": "3d",
-     "size": 506808
+     "size": 563128
     },
     {
-     "file": "3d5b8ffa31ccf5b0901c2f51-w_sg_assaultshotgun.glb",
+     "file": "a75645f3815da4bea410d1db-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/killa-black-eyes/w_sg_assaultshotgun.webp?v=921537f01b",
      "shotKind": "3d",
-     "size": 425580
+     "size": 486740
     }
    ],
    "name": "Killa Black Eyes",
@@ -7330,88 +7330,88 @@
    "id": "killa-neon-paint-v2",
    "models3d": [
     {
-     "file": "a805c0b97d11fffb0d52de6d-w_ar_carbinerifle.glb",
+     "file": "e40f43444ba283bf0962486a-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/killa-neon-paint-v2/w_ar_carbinerifle.webp?v=01cad99a85",
      "shotKind": "3d",
-     "size": 460844
+     "size": 705872
     },
     {
-     "file": "e49ee9a9da15eb3705b2b180-w_ar_heavyrifleh.glb",
+     "file": "ab5f8cc8422aa877b7342d28-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
      "shot": "shots/killa-neon-paint-v2/w_ar_heavyrifleh.webp?v=083908474f",
      "shotKind": "3d",
-     "size": 410992
+     "size": 667368
     },
     {
-     "file": "419fc5ebb6df6aab2ed149dc-w_ar_specialcarbine.glb",
+     "file": "e696514196c7af2f323baf72-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/killa-neon-paint-v2/w_ar_specialcarbine.webp?v=948452ac6c",
      "shotKind": "3d",
-     "size": 424632
+     "size": 606664
     },
     {
-     "file": "00837166853682a10514f673-w_ar_specialcarbinemk2.glb",
+     "file": "fafea75105ebfb554dfdcc55-w_ar_specialcarbinemk2.glb",
      "name": "Special Carbine Mk II",
      "shot": "shots/killa-neon-paint-v2/w_ar_specialcarbinemk2.webp?v=b31b976205",
      "shotKind": "3d",
-     "size": 406432
+     "size": 620908
     },
     {
-     "file": "ff589b082a5ee37c3edd4742-w_mg_combatmgmk2.glb",
+     "file": "e9846d75f870d1cca9b2bfb6-w_mg_combatmgmk2.glb",
      "name": "Combat MG Mk II",
      "shot": "shots/killa-neon-paint-v2/w_mg_combatmgmk2.webp?v=d011995573",
      "shotKind": "3d",
-     "size": 427532
+     "size": 723780
     },
     {
-     "file": "ab5da78ac5a1d010f373a41a-w_sb_minismg.glb",
+     "file": "6d3b1aba85fb36a34ad1c5c1-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/killa-neon-paint-v2/w_sb_minismg.webp?v=1a9ed61658",
      "shotKind": "3d",
-     "size": 345060
+     "size": 504776
     },
     {
-     "file": "0c55ab53d2856f3fa426ac2a-w_sg_assaultshotgun.glb",
+     "file": "ca69d11e9e7e56fe3414711b-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/killa-neon-paint-v2/w_sg_assaultshotgun.webp?v=a38a3ec74a",
      "shotKind": "3d",
-     "size": 296972
+     "size": 535492
     },
     {
-     "file": "91708a160e4a55aa9da9ac22-w_sg_heavyshotgun.glb",
+     "file": "1b404e722522ed4a01d5c150-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/killa-neon-paint-v2/w_sg_heavyshotgun.webp?v=2cbc28eec8",
      "shotKind": "3d",
-     "size": 411432
+     "size": 611400
     },
     {
-     "file": "ddb8445c621e9c3d6e1f6a90-w_sr_heavysniper.glb",
+     "file": "849db90c765a59c3be97edc5-w_sr_heavysniper.glb",
      "name": "Heavy Sniper",
      "shot": "shots/killa-neon-paint-v2/w_sr_heavysniper.webp?v=b54b8d6cc1",
      "shotKind": "3d",
-     "size": 18180
+     "size": 38716
     },
     {
-     "file": "6e906ff7d81a3b47e4d63b7a-w_sr_heavysnipermk2.glb",
+     "file": "7059367cc3f89b1ffa87e6e6-w_sr_heavysnipermk2.glb",
      "name": "Heavy Sniper Mk II",
      "shot": "shots/killa-neon-paint-v2/w_sr_heavysnipermk2.webp?v=64752c691e",
      "shotKind": "3d",
-     "size": 50988
+     "size": 121580
     },
     {
-     "file": "9aeede635ae503abbc2c2eb6-w_sr_marksmanriflemk2.glb",
+     "file": "f17ff58aea544ba7f4572a94-w_sr_marksmanriflemk2.glb",
      "name": "Marksman Rifle Mk II",
      "shot": "shots/killa-neon-paint-v2/w_sr_marksmanriflemk2.webp?v=d08509ead8",
      "shotKind": "3d",
-     "size": 79360
+     "size": 193448
     },
     {
-     "file": "8f1cf9bde871667802701c10-w_sr_precisionrifle_reh.glb",
+     "file": "8cd1c8addd4bd2590cb215f1-w_sr_precisionrifle_reh.glb",
      "name": "Precision Rifle",
      "shot": "shots/killa-neon-paint-v2/w_sr_precisionrifle_reh.webp?v=2b248ce285",
      "shotKind": "3d",
-     "size": 91192
+     "size": 226652
     }
    ],
    "name": "Killa Neon Paint v2",
@@ -7460,39 +7460,39 @@
    "id": "killa-realistic",
    "models3d": [
     {
-     "file": "0494dd88e6c5fadf01e316db-w_ar_carbinerifle.glb",
+     "file": "16e2d7638cf364c6d6c39075-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/killa-realistic/w_ar_carbinerifle.webp?v=8ff48a08e8",
      "shotKind": "3d",
-     "size": 1683936
+     "size": 2265052
     },
     {
-     "file": "b9d0638f25f5b1a4ce234570-w_ar_specialcarbine.glb",
+     "file": "646e85942d97bb4469688a8e-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/killa-realistic/w_ar_specialcarbine.webp?v=3c7cd1ed44",
      "shotKind": "3d",
-     "size": 1657104
+     "size": 2160332
     },
     {
-     "file": "77df40374c440843edd12578-w_pi_revolver.glb",
+     "file": "4a158b1ca4dc3598b9496819-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/killa-realistic/w_pi_revolver.webp?v=2c8d6e5f03",
      "shotKind": "3d",
-     "size": 164652
+     "size": 354512
     },
     {
-     "file": "a341f5db97ea487ff14bb765-w_sb_minismg.glb",
+     "file": "bd134aee0b2d8028898d0e0c-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/killa-realistic/w_sb_minismg.webp?v=f191209271",
      "shotKind": "3d",
-     "size": 1472600
+     "size": 1661040
     },
     {
-     "file": "56057a20ecb3e5cfb0ea85fc-w_sg_assaultshotgun.glb",
+     "file": "da0b863b787624a783a31d61-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/killa-realistic/w_sg_assaultshotgun.webp?v=cc49fda0ad",
      "shotKind": "3d",
-     "size": 1481032
+     "size": 1677520
     }
    ],
    "name": "Killa Realistic",
@@ -7593,32 +7593,32 @@
    "id": "killa-redglass",
    "models3d": [
     {
-     "file": "e4663fe4228b2fc875dad7d1-w_ar_carbinerifle.glb",
+     "file": "8a167d5ac73f2b3a9f4f7a59-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/killa-redglass/w_ar_carbinerifle.webp?v=ebe6fe330a",
      "shotKind": "3d",
-     "size": 167948
+     "size": 444760
     },
     {
-     "file": "15c4da7869d970fdd39a44e7-w_ar_specialcarbine.glb",
+     "file": "459cd288f3e138ce44b910e6-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/killa-redglass/w_ar_specialcarbine.webp?v=3b43ff51a7",
      "shotKind": "3d",
-     "size": 60972
+     "size": 129928
     },
     {
-     "file": "ad959445b69a86cc4f3b06be-w_pi_revolver.glb",
+     "file": "3a3d1ec1a9ac61a6f96d3d43-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/killa-redglass/w_pi_revolver.webp?v=e3bb031657",
      "shotKind": "3d",
-     "size": 261304
+     "size": 580828
     },
     {
-     "file": "630c675043c440c8cb4a1c98-w_sb_minismg.glb",
+     "file": "50b5e5387f8cfceddb2c8d81-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/killa-redglass/w_sb_minismg.webp?v=8106b5ba9b",
      "shotKind": "3d",
-     "size": 55460
+     "size": 112684
     }
    ],
    "name": "Killa Redglass",
@@ -7736,39 +7736,39 @@
    "id": "little-240",
    "models3d": [
     {
-     "file": "06f92f862511866a0a64366f-w_ar_carbinerifle.glb",
+     "file": "4e30b025c4837175796b157a-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/little-240/w_ar_carbinerifle.webp?v=fe38203768",
      "shotKind": "3d",
-     "size": 903716
+     "size": 1072964
     },
     {
-     "file": "fa0a9b5090c1ff901212bf0e-w_ar_specialcarbine.glb",
+     "file": "7374996bff7e7da26be018ab-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/little-240/w_ar_specialcarbine.webp?v=02c938079e",
      "shotKind": "3d",
-     "size": 1162964
+     "size": 1229200
     },
     {
-     "file": "71718cd2fab7792ff4d74f33-w_pi_revolver.glb",
+     "file": "f5bd09c03f222957968d50fa-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/little-240/w_pi_revolver.webp?v=a34784bbe8",
      "shotKind": "3d",
-     "size": 339500
+     "size": 383320
     },
     {
-     "file": "2bdc5185a7aa68c9a117a10a-w_sb_minismg.glb",
+     "file": "2e3ac6527f7d16a6620588d2-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/little-240/w_sb_minismg.webp?v=bc9f9cb2c8",
      "shotKind": "3d",
-     "size": 907224
+     "size": 944428
     },
     {
-     "file": "2846730a79ff6c033de5c9e1-w_sg_assaultshotgun.glb",
+     "file": "3a459ad5103d5a9d98d4bf17-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/little-240/w_sg_assaultshotgun.webp?v=0c0894cbc4",
      "shotKind": "3d",
-     "size": 1156620
+     "size": 1214880
     }
    ],
    "name": "Little 240",
@@ -7885,39 +7885,39 @@
    "id": "nebula-killa",
    "models3d": [
     {
-     "file": "0fcb683b9b61f81db4aa9533-w_ar_carbinerifle.glb",
+     "file": "9f09d9b82911a02b2ffedb17-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/nebula-killa/w_ar_carbinerifle.webp?v=7a2e0b8f8d",
      "shotKind": "3d",
-     "size": 700160
+     "size": 1219988
     },
     {
-     "file": "f263f0249e5ef3bcbc4062fc-w_ar_specialcarbine.glb",
+     "file": "000d9cc37704a0af08c52a12-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/nebula-killa/w_ar_specialcarbine.webp?v=2a04733c42",
      "shotKind": "3d",
-     "size": 716224
+     "size": 1227652
     },
     {
-     "file": "34c92050d975e928e1950f0e-w_pi_revolver.glb",
+     "file": "280dc61266a36f0b9bf8c205-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/nebula-killa/w_pi_revolver.webp?v=e5a152d573",
      "shotKind": "3d",
-     "size": 593152
+     "size": 1145852
     },
     {
-     "file": "c6e0ed3c71c45cd995bee6e4-w_sb_minismg.glb",
+     "file": "30361b30a5c6bb67db6928f5-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/nebula-killa/w_sb_minismg.webp?v=86732ebf75",
      "shotKind": "3d",
-     "size": 692920
+     "size": 1185516
     },
     {
-     "file": "75754a9c64cf2867396829dd-w_sg_assaultshotgun.glb",
+     "file": "0def34f126715d88da583786-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/nebula-killa/w_sg_assaultshotgun.webp?v=3173bdb877",
      "shotKind": "3d",
-     "size": 689152
+     "size": 1192816
     }
    ],
    "name": "Nebula Killa",
@@ -8035,32 +8035,32 @@
    "id": "neon-stroke-240",
    "models3d": [
     {
-     "file": "86ae8cf36c1885ae68c220c5-w_ar_carbinerifle.glb",
+     "file": "a1ea3abc1151ac78457755dd-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/neon-stroke-240/w_ar_carbinerifle.webp?v=fc967c4910",
      "shotKind": "3d",
-     "size": 380088
+     "size": 675896
     },
     {
-     "file": "e1e8dc192e74d2e76c1c450f-w_ar_specialcarbine.glb",
+     "file": "05e421c3b8ec4cd8438ceafb-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/neon-stroke-240/w_ar_specialcarbine.webp?v=c0f0e15d53",
      "shotKind": "3d",
-     "size": 329956
+     "size": 402012
     },
     {
-     "file": "b2e3e44340f1a9fcc883e3b9-w_sb_minismg.glb",
+     "file": "9d2af95f48af0c6f37ae02c7-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/neon-stroke-240/w_sb_minismg.webp?v=45e9ac09f9",
      "shotKind": "3d",
-     "size": 337268
+     "size": 393396
     },
     {
-     "file": "94ea378cff9c5eae5a33d0ea-w_sg_assaultshotgun.glb",
+     "file": "4231974c8abdf2d3ff3dd465-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/neon-stroke-240/w_sg_assaultshotgun.webp?v=f08c3b8276",
      "shotKind": "3d",
-     "size": 344408
+     "size": 402428
     }
    ],
    "name": "Neon Stroke 240",
@@ -8108,60 +8108,60 @@
    "id": "pink-wrap-240",
    "models3d": [
     {
-     "file": "e0011e1a9c7ef34508d03f8b-w_ar_carbinerifle.glb",
+     "file": "d31cea6eadea91361ef1bd7c-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/pink-wrap-240/w_ar_carbinerifle.webp?v=e5b7506260",
      "shotKind": "3d",
-     "size": 654476
+     "size": 875148
     },
     {
-     "file": "63950962fb63d59d7e830925-w_ar_heavyrifleh.glb",
+     "file": "dc88b5521c988b3f01b54b20-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
      "shot": "shots/pink-wrap-240/w_ar_heavyrifleh.webp?v=2765d833da",
      "shotKind": "3d",
-     "size": 507740
+     "size": 729060
     },
     {
-     "file": "d13565f59927679f696c05ff-w_ar_specialcarbine.glb",
+     "file": "a53a862023c67bd2720a9955-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/pink-wrap-240/w_ar_specialcarbine.webp?v=ba97378aa7",
      "shotKind": "3d",
-     "size": 808180
+     "size": 1129236
     },
     {
-     "file": "dcd8662a27fde27a3011bc5d-w_mg_combatmgmk2.glb",
+     "file": "6c66dd75ebd0cf242ca2cd5a-w_mg_combatmgmk2.glb",
      "name": "Combat MG Mk II",
      "shot": "shots/pink-wrap-240/w_mg_combatmgmk2.webp?v=26a001c892",
      "shotKind": "3d",
-     "size": 930248
+     "size": 1193580
     },
     {
-     "file": "8f5239decf58515b12288ff6-w_pi_revolver.glb",
+     "file": "a43949ccfec2643483b57e38-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/pink-wrap-240/w_pi_revolver.webp?v=e9e17d93f9",
      "shotKind": "3d",
-     "size": 490416
+     "size": 706296
     },
     {
-     "file": "fb6a91a2a6217fd1e6844ef4-w_sb_minismg.glb",
+     "file": "ea19dbb05337de8e9b5019c9-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/pink-wrap-240/w_sb_minismg.webp?v=048fd7fa44",
      "shotKind": "3d",
-     "size": 871276
+     "size": 954292
     },
     {
-     "file": "ee144600363dca57e7b1a8cb-w_sg_assaultshotgun.glb",
+     "file": "bd77de0fd4fa26792ab65240-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/pink-wrap-240/w_sg_assaultshotgun.webp?v=5d312ed804",
      "shotKind": "3d",
-     "size": 759888
+     "size": 952208
     },
     {
-     "file": "4b23fb5457161882f9ea45cd-w_sg_heavyshotgun.glb",
+     "file": "12d1b11fe97cb67302cf45d5-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/pink-wrap-240/w_sg_heavyshotgun.webp?v=ecb100cf25",
      "shotKind": "3d",
-     "size": 864356
+     "size": 1094772
     }
    ],
    "name": "Pink Wrap 240",
@@ -8261,39 +8261,39 @@
    "id": "silent-240",
    "models3d": [
     {
-     "file": "8cda992e35878aa92cba4ae5-w_ar_carbinerifle.glb",
+     "file": "cb8075b41e32c697c2a1ea52-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/silent-240/w_ar_carbinerifle.webp?v=e8a0b2c07f",
      "shotKind": "3d",
-     "size": 1267228
+     "size": 1418200
     },
     {
-     "file": "b05cb886172842f6a20a3f85-w_ar_specialcarbine.glb",
+     "file": "b0c847733711570c9022381d-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/silent-240/w_ar_specialcarbine.webp?v=f3a9a58218",
      "shotKind": "3d",
-     "size": 1360916
+     "size": 1534524
     },
     {
-     "file": "52f8a78708ebe76683e6bb77-w_pi_revolver.glb",
+     "file": "b9aab6877a92d490dce5de3c-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/silent-240/w_pi_revolver.webp?v=c44cf1f8d3",
      "shotKind": "3d",
-     "size": 505132
+     "size": 548988
     },
     {
-     "file": "9b2ba025ed1f84619866cf79-w_sb_minismg.glb",
+     "file": "46704a25ece417e1e38ad21b-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/silent-240/w_sb_minismg.webp?v=7cce11c243",
      "shotKind": "3d",
-     "size": 1336124
+     "size": 1431132
     },
     {
-     "file": "a9e257e674ad61730e0e98d1-w_sg_assaultshotgun.glb",
+     "file": "7d492aa7b360758adca7d270-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/silent-240/w_sg_assaultshotgun.webp?v=b3065ceab8",
      "shotKind": "3d",
-     "size": 1333140
+     "size": 1465460
     }
    ],
    "name": "Silent 240",
@@ -8411,32 +8411,32 @@
    "id": "snake-240",
    "models3d": [
     {
-     "file": "c4220a732d4df6be3e94909e-w_ar_carbinerifle.glb",
+     "file": "b38323ff61331412d02c6c56-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/snake-240/w_ar_carbinerifle.webp?v=89e2273cce",
      "shotKind": "3d",
-     "size": 320412
+     "size": 373492
     },
     {
-     "file": "3aaf559cda5b229848bb7fa3-w_ar_specialcarbine.glb",
+     "file": "5942c935736c817d49a0dbaa-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/snake-240/w_ar_specialcarbine.webp?v=eafee61a56",
      "shotKind": "3d",
-     "size": 273328
+     "size": 313180
     },
     {
-     "file": "2987c510d04dff98737b4b5e-w_sb_minismg.glb",
+     "file": "81568b13510dc0b5fae9257d-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/snake-240/w_sb_minismg.webp?v=d19b0a9618",
      "shotKind": "3d",
-     "size": 293204
+     "size": 321876
     },
     {
-     "file": "904f97818b020d91c1017388-w_sg_assaultshotgun.glb",
+     "file": "c04b44becd9b7cdfd353aa3d-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/snake-240/w_sg_assaultshotgun.webp?v=6342ae2d94",
      "shotKind": "3d",
-     "size": 388232
+     "size": 423764
     }
    ],
    "name": "Snake 240",
@@ -8502,67 +8502,67 @@
    "id": "spider-man-240",
    "models3d": [
     {
-     "file": "fd03be96e11ee965b3513d3e-w_ar_carbinerifle.glb",
+     "file": "1ae49a2f38227a8baba2a781-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/spider-man-240/w_ar_carbinerifle.webp?v=286180a490",
      "shotKind": "3d",
-     "size": 2870828
+     "size": 3436656
     },
     {
-     "file": "2292e5c22365a4f26c3df82f-w_ar_heavyrifleh.glb",
+     "file": "e6eca7d3e1d6a45c53695e2e-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
      "shot": "shots/spider-man-240/w_ar_heavyrifleh.webp?v=29ab5c4e26",
      "shotKind": "3d",
-     "size": 1118808
+     "size": 2461660
     },
     {
-     "file": "d350d6364cd72e6355a11888-w_ar_specialcarbine.glb",
+     "file": "bc08a26a109fb95ae840c8fb-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/spider-man-240/w_ar_specialcarbine.webp?v=1792daca5c",
      "shotKind": "3d",
-     "size": 3097704
+     "size": 4017816
     },
     {
-     "file": "8a5fe294cf972d45bbd0f249-w_mg_combatmgmk2.glb",
+     "file": "e201a3ae7c5bee3540e1703e-w_mg_combatmgmk2.glb",
      "name": "Combat MG Mk II",
      "shot": "shots/spider-man-240/w_mg_combatmgmk2.webp?v=80fca48d26",
      "shotKind": "3d",
-     "size": 2353544
+     "size": 3234636
     },
     {
-     "file": "3f5512d7a1bf1d1a98995a73-w_pi_revolver.glb",
+     "file": "0513644c74fac4554eb13e17-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/spider-man-240/w_pi_revolver.webp?v=bb2d55675f",
      "shotKind": "3d",
-     "size": 800700
+     "size": 1515664
     },
     {
-     "file": "bf37b9d541a25297a641a895-w_sb_minismg.glb",
+     "file": "a8dddd36a5894ca6f6e70f50-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/spider-man-240/w_sb_minismg.webp?v=8c6393d5c3",
      "shotKind": "3d",
-     "size": 2199912
+     "size": 2555672
     },
     {
-     "file": "a1af6a312b88e6fa585b766b-w_sg_assaultshotgun.glb",
+     "file": "82e2353e68f15b3d66704059-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/spider-man-240/w_sg_assaultshotgun.webp?v=0e9ae8db52",
      "shotKind": "3d",
-     "size": 2999132
+     "size": 3819944
     },
     {
-     "file": "381716bdfdf5db70363ba7ac-w_sg_heavyshotgun.glb",
+     "file": "7c085a09ece8d0b315021689-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/spider-man-240/w_sg_heavyshotgun.webp?v=e96941bc89",
      "shotKind": "3d",
-     "size": 2476836
+     "size": 3389000
     },
     {
-     "file": "e402114587bf620aecef6352-w_sr_heavysniper.glb",
+     "file": "6344fc1ae3c928f36d94def4-w_sr_heavysniper.glb",
      "name": "Heavy Sniper",
      "shot": "shots/spider-man-240/w_sr_heavysniper.webp?v=63c858ffa7",
      "shotKind": "3d",
-     "size": 2455652
+     "size": 3644852
     }
    ],
    "name": "Spider Man 240",
@@ -8680,39 +8680,39 @@
    "id": "test-spider-man-240",
    "models3d": [
     {
-     "file": "709d0a9fbb06275168d3afd9-w_ar_carbinerifle.glb",
+     "file": "3be28ba0fd9268660e76f753-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/test-spider-man-240/w_ar_carbinerifle.webp?v=55c5b2c0eb",
      "shotKind": "3d",
-     "size": 725664
+     "size": 1575564
     },
     {
-     "file": "eee91ee5c6113af28d60abe2-w_ar_specialcarbine.glb",
+     "file": "f0ce9567e5997881a395d1f6-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/test-spider-man-240/w_ar_specialcarbine.webp?v=caf56de0e4",
      "shotKind": "3d",
-     "size": 774196
+     "size": 1662448
     },
     {
-     "file": "09f821931385e2e0c5b55d1a-w_pi_revolver.glb",
+     "file": "507f9e82c276a7448bb4af1c-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/test-spider-man-240/w_pi_revolver.webp?v=c37422855d",
      "shotKind": "3d",
-     "size": 528124
+     "size": 1162016
     },
     {
-     "file": "e6fdf24d2d02ff2a09580b6c-w_sb_minismg.glb",
+     "file": "32c7a2389a26b98d237c69aa-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/test-spider-man-240/w_sb_minismg.webp?v=d4c0e58911",
      "shotKind": "3d",
-     "size": 515960
+     "size": 800760
     },
     {
-     "file": "bbdf80cf04aa083860cfec4b-w_sg_assaultshotgun.glb",
+     "file": "2f89986d5a9ab13fa679773d-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/test-spider-man-240/w_sg_assaultshotgun.webp?v=8a7e719e99",
      "shotKind": "3d",
-     "size": 699168
+     "size": 1293728
     }
    ],
    "name": "Test Spider Man 240",
@@ -8830,39 +8830,39 @@
    "id": "thorsight",
    "models3d": [
     {
-     "file": "581c4058bab60f2cb16c3826-w_ar_carbinerifle.glb",
+     "file": "e557a08bdfebee4986e66f74-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/thorsight/w_ar_carbinerifle.webp?v=55147477ab",
      "shotKind": "3d",
-     "size": 3085972
+     "size": 3138476
     },
     {
-     "file": "ccde195a95994fa20523bfbe-w_ar_specialcarbine.glb",
+     "file": "8ebd4de16428bd478c38316c-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/thorsight/w_ar_specialcarbine.webp?v=7d87a3b2cb",
      "shotKind": "3d",
-     "size": 2867652
+     "size": 2948856
     },
     {
-     "file": "7ad893deafc140655cc62597-w_pi_revolver.glb",
+     "file": "6d56775ae0c5ebdd256ec05c-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/thorsight/w_pi_revolver.webp?v=7b2ff57a11",
      "shotKind": "3d",
-     "size": 344536
+     "size": 390680
     },
     {
-     "file": "4f01f02262fe1e7a57c8ebd1-w_sb_minismg.glb",
+     "file": "e633b00c239f3cbc9044a8a9-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/thorsight/w_sb_minismg.webp?v=c382e74151",
      "shotKind": "3d",
-     "size": 765304
+     "size": 831752
     },
     {
-     "file": "d5513b60beef219c5818e762-w_sg_assaultshotgun.glb",
+     "file": "ab7b2b56a5fbb7f86198b046-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/thorsight/w_sg_assaultshotgun.webp?v=1efaa90db2",
      "shotKind": "3d",
-     "size": 992744
+     "size": 1026396
     }
    ],
    "name": "Thorsight",
@@ -8910,74 +8910,74 @@
    "id": "usa",
    "models3d": [
     {
-     "file": "9fd0703363da060559b6bf3a-w_ar_heavyrifleh.glb",
+     "file": "53f50b0854ce4966971669db-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
      "shot": "shots/usa/w_ar_heavyrifleh.webp?v=51af8481dc",
      "shotKind": "3d",
-     "size": 1032936
+     "size": 2953672
     },
     {
-     "file": "47c261c96724cf94bd924f8c-w_ar_musket.glb",
+     "file": "7ef8a9a313f92a5ea95cc98f-w_ar_musket.glb",
      "name": "Musket",
      "shot": "shots/usa/w_ar_musket.webp?v=1f3bcdd5d8",
      "shotKind": "3d",
-     "size": 34924
+     "size": 85712
     },
     {
-     "file": "bab951dcdb712e213d0bfb7a-w_ar_specialcarbinemk2.glb",
+     "file": "5d305a0dbd3d51f2f89e65f6-w_ar_specialcarbinemk2.glb",
      "name": "Special Carbine Mk II",
      "shot": "shots/usa/w_ar_specialcarbinemk2.webp?v=631cea944e",
      "shotKind": "3d",
-     "size": 1208804
+     "size": 3382560
     },
     {
-     "file": "584cf7ee105a0adcb4f74d26-w_mg_combatmgmk2.glb",
+     "file": "e0f1b42e61fd33cb08461f41-w_mg_combatmgmk2.glb",
      "name": "Combat MG Mk II",
      "shot": "shots/usa/w_mg_combatmgmk2.webp?v=4cdd1c910c",
      "shotKind": "3d",
-     "size": 871944
+     "size": 2949692
     },
     {
-     "file": "f8603b8ca5928cb487dc612e-w_sg_assaultshotgun.glb",
+     "file": "b29295c450608eca7c9215ce-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/usa/w_sg_assaultshotgun.webp?v=decc0a35aa",
      "shotKind": "3d",
-     "size": 781680
+     "size": 2736180
     },
     {
-     "file": "5ff687fbf2300ebb58b02d5e-w_sg_heavyshotgun.glb",
+     "file": "4a31b54799a3acc8424d5721-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
      "shot": "shots/usa/w_sg_heavyshotgun.webp?v=6885808e2a",
      "shotKind": "3d",
-     "size": 608104
+     "size": 2469800
     },
     {
-     "file": "24cc1f710398e7ca26a34a7e-w_sr_heavysniper.glb",
+     "file": "1e0ac354ae68aa8a802329c8-w_sr_heavysniper.glb",
      "name": "Heavy Sniper",
      "shot": "shots/usa/w_sr_heavysniper.webp?v=0e5ccbcddf",
      "shotKind": "3d",
-     "size": 19516
+     "size": 40064
     },
     {
-     "file": "e53b668a93a9f1002acb2de2-w_sr_heavysnipermk2.glb",
+     "file": "e07e2547a88335a58c9a4578-w_sr_heavysnipermk2.glb",
      "name": "Heavy Sniper Mk II",
      "shot": "shots/usa/w_sr_heavysnipermk2.webp?v=85ea740454",
      "shotKind": "3d",
-     "size": 72844
+     "size": 194224
     },
     {
-     "file": "194193c0de0e5ed9a19dc125-w_sr_marksmanriflemk2.glb",
+     "file": "7104cb147c64b265abfeb9b9-w_sr_marksmanriflemk2.glb",
      "name": "Marksman Rifle Mk II",
      "shot": "shots/usa/w_sr_marksmanriflemk2.webp?v=ed4bd629b3",
      "shotKind": "3d",
-     "size": 88264
+     "size": 237524
     },
     {
-     "file": "bfbe36a06bd75473005bca40-w_sr_precisionrifle_reh.glb",
+     "file": "3f31c555d73992050c23831a-w_sr_precisionrifle_reh.glb",
      "name": "Precision Rifle",
      "shot": "shots/usa/w_sr_precisionrifle_reh.webp?v=c08bce7596",
      "shotKind": "3d",
-     "size": 152724
+     "size": 428492
     }
    ],
    "name": "Usa",
@@ -9042,32 +9042,32 @@
    "id": "white-by-vayronmods",
    "models3d": [
     {
-     "file": "0905b9d9e75149f96493e1b7-w_ar_carbinerifle.glb",
+     "file": "fe7fe04e08987acc88c56423-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/white-by-vayronmods/w_ar_carbinerifle.webp?v=f06b654783",
      "shotKind": "3d",
-     "size": 2973156
+     "size": 3137688
     },
     {
-     "file": "f4378210e90fbef9f17770af-w_ar_specialcarbine.glb",
+     "file": "e861750582811e4a3051c22d-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/white-by-vayronmods/w_ar_specialcarbine.webp?v=f3d0b85cc8",
      "shotKind": "3d",
-     "size": 82028
+     "size": 121672
     },
     {
-     "file": "170bd7a6ba615089d0e225a3-w_pi_revolver.glb",
+     "file": "26ef0089420fa054a04b3d4d-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/white-by-vayronmods/w_pi_revolver.webp?v=85fd38cf4f",
      "shotKind": "3d",
-     "size": 43772
+     "size": 97208
     },
     {
-     "file": "ae799d8e876408e25322afc5-w_sb_minismg.glb",
+     "file": "6d67dc24b90e7415726b124f-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/white-by-vayronmods/w_sb_minismg.webp?v=6eab160b29",
      "shotKind": "3d",
-     "size": 2655348
+     "size": 2687720
     }
    ],
    "name": "White by Vayronmods",
@@ -9168,39 +9168,39 @@
    "id": "white-liquid-skulls-240",
    "models3d": [
     {
-     "file": "3a1bfb2d830c1a6656a596c9-w_ar_carbinerifle.glb",
+     "file": "d83bdae72a03e0330dd326a9-w_ar_carbinerifle.glb",
      "name": "Carbine Rifle",
      "shot": "shots/white-liquid-skulls-240/w_ar_carbinerifle.webp?v=e60230cf97",
      "shotKind": "3d",
-     "size": 1034112
+     "size": 1804456
     },
     {
-     "file": "17c37f1f231f9b485ec0dae2-w_ar_specialcarbine.glb",
+     "file": "9fc65a8add81429634b6b10d-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
      "shot": "shots/white-liquid-skulls-240/w_ar_specialcarbine.webp?v=1c1fd01fae",
      "shotKind": "3d",
-     "size": 939688
+     "size": 1669516
     },
     {
-     "file": "4472fbf88d671e4ad9ef5caa-w_pi_revolver.glb",
+     "file": "7ed5a2cae72ba1710236285e-w_pi_revolver.glb",
      "name": "Heavy Revolver",
      "shot": "shots/white-liquid-skulls-240/w_pi_revolver.webp?v=aea21ee6ce",
      "shotKind": "3d",
-     "size": 619268
+     "size": 1078172
     },
     {
-     "file": "2b03fe6c7bf985210891ae9d-w_sb_minismg.glb",
+     "file": "8e919ee6ed92d7bc801d3f6e-w_sb_minismg.glb",
      "name": "Mini SMG",
      "shot": "shots/white-liquid-skulls-240/w_sb_minismg.webp?v=08a155e2de",
      "shotKind": "3d",
-     "size": 699952
+     "size": 1125116
     },
     {
-     "file": "0c31c31d5fc2dabea2f71ff5-w_sg_assaultshotgun.glb",
+     "file": "89076c70909ea577b1f00619-w_sg_assaultshotgun.glb",
      "name": "Assault Shotgun",
      "shot": "shots/white-liquid-skulls-240/w_sg_assaultshotgun.webp?v=6f5967d477",
      "shotKind": "3d",
-     "size": 1111784
+     "size": 2176004
     }
    ],
    "name": "White Liquid Skulls 240",
@@ -14073,5 +14073,5 @@
   }
  ],
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
- "signature": "e6UgQygdRS93RfGub6c/e6pe+oek03NZJF8QaRW2LbFnkJIyJ2A+MrmZFH54mfY7a6rUpouk0L/InUo8Ll8vBg=="
+ "signature": "L2eKDMlVoLi6+Qd5dZwkjZSRDTEcLjFYjhx+8ESrKFiZ51DKxxGTN0zIvSYat7lG+wruUYgC/7n7xtnt+jmoAQ=="
 }
