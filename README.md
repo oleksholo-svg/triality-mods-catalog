@@ -2,7 +2,7 @@
 
 Этот репозиторий заполняется автоматически командой `npm run publish-mods`. Вручную здесь ничего менять не нужно.
 
-Модов: 177. Обновлено: 2026-12-24T01:04:00.993Z.
+Модов: 216. Обновлено: 2026-12-29T04:33:30.203Z.
 
 ## sounds
 
@@ -77,20 +77,61 @@
 ## redux
 
 - 2016
+- 240 Plavnost V22
+- 812
+- Allegri V3
+- Alliance V2
 - Angel VZP
+- Anteiku V2
+- Barbie
+- Blink x Skye
 - Bublik Dark V2
 - Ca3sar
+- Cartel
+- Cloud
+- Clxn95 V6
+- Competitive
+- Depressed V2
+- Dispelled
+- Fiend V3
 - Freestyle Rework
+- Glow V4
+- Godmode
+- Gothic V2
+- Graff Pack 11
+- Graff V2
+- Gucci V2
+- Gucci V3
+- Helzy X10
+- Helzy X2
+- Homixide
+- Kartoshka
+- Killa V7 2.0
+- Luv
+- Mario Panamera V3
+- Monochrome V2
+- Nick V7
+- Panamera V4
+- Panika V2
+- Private Goth
+- Silexss Capt
 - Struggle V1
+- Summer
+- Thugger
+- Toofiz V4
+- Velocity V2
+- Vzp Enhanced V2
+- Watta Fps Boost
+- White NN
+- Whoe1ya V4
+- Zov 2.0
 - Fps Boost Ever 240 v25
 - Gloomy v2
 - Halloween v27 240
 - The Saddest v3
 - Type London by Sinkies
-- Anteiku v2
 - Ayato Traur
 - Bakugan v2
-- Blink x Skye
 - Bublik Aura
 - Bublik Competitive v2
 - Bublik Dark
@@ -99,8 +140,6 @@
 - Dissentry
 - Dissentry v2
 - Glek
-- Godmode
-- Monochrome v2
 - Nate. Unholly Fps Boost
 
 ## settings
