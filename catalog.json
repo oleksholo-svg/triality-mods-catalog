@@ -2546,6 +2546,21 @@
          "size": 297848832
         }
        ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "43c5fe220c2f98ac38341854-update.rpf.tmrpf",
+           "sha256": "43c5fe220c2f98ac383418543bc7971aea09a0ef42fecec4395e9382407ad359",
+           "size": 484612040,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "43c5fe220c2f98ac383418543bc7971aea09a0ef42fecec4395e9382407ad359",
+         "size": 484612040
+        }
+       ],
        "sha256": "eb3260cf155d6532d8262038664051ad2c1b68b96f2b8854888a7125d465106c",
        "size": 4297848832,
        "target": "update/update.rpf"
@@ -3351,6 +3366,21 @@
          "name": "0303aaa85ec746eae433e1af-update.rpf.p02of02",
          "sha256": "a2aaa3d58e79ad0f7b877d8797dc98ebf79bfb08f7395ed7281c8ac7f0791ff1",
          "size": 1406381056
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "a1757bd42e8f86b3f1765882-update.rpf.tmrpf",
+           "sha256": "a1757bd42e8f86b3f176588212358419227bb36dfdfbd46d35b6038f0c6a22ce",
+           "size": 778038886,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "a1757bd42e8f86b3f176588212358419227bb36dfdfbd46d35b6038f0c6a22ce",
+         "size": 778038886
         }
        ],
        "sha256": "0303aaa85ec746eae433e1af3e61a35bc093944e571a581d1ae82bcf58f411c1",
@@ -4245,6 +4275,21 @@
          "size": 840279040
         }
        ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "610d57aefae882dff5046044-update.rpf.tmrpf",
+           "sha256": "610d57aefae882dff5046044d54f94cb28d8701f9609ed8d2e0c8d2073ad4ea2",
+           "size": 700792300,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "610d57aefae882dff5046044d54f94cb28d8701f9609ed8d2e0c8d2073ad4ea2",
+         "size": 700792300
+        }
+       ],
        "sha256": "1b277bf924517441c07b84f3c4d79063486f4194319d274d21cf4c45af74c544",
        "size": 2840279040,
        "target": "update/update.rpf"
@@ -4629,6 +4674,21 @@
          "name": "f1837b604138c13b902a722d-update.rpf.p02of02",
          "sha256": "f5c05e4bb9accfbc0fb14c25cb8ae23150f4474c0ddfed06c8b040216d047c68",
          "size": 10816512
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "d4ccbfd76d532355ad6d84d2-update.rpf.tmrpf",
+           "sha256": "d4ccbfd76d532355ad6d84d27b15062a71c83ce4ca042c48505fa08efbe72d89",
+           "size": 22037869,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "d4ccbfd76d532355ad6d84d27b15062a71c83ce4ca042c48505fa08efbe72d89",
+         "size": 22037869
         }
        ],
        "sha256": "f1837b604138c13b902a722df5dd2b88274f729663ea0b52f7d8c80c9364c563",
@@ -5259,6 +5319,21 @@
          "size": 1419817472
         }
        ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "3c8055d15028a3e19e617ea4-update.rpf.tmrpf",
+           "sha256": "3c8055d15028a3e19e617ea45f1fdf17c97ef626415ca88ed978f0a734dc26a3",
+           "size": 1672094294,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "3c8055d15028a3e19e617ea45f1fdf17c97ef626415ca88ed978f0a734dc26a3",
+         "size": 1672094294
+        }
+       ],
        "sha256": "4576aeca311261e57bcb038137d6da62641c39823ab6a29120aaceeecb1eb9e1",
        "size": 3419817472,
        "target": "update/update.rpf"
@@ -5305,6 +5380,21 @@
          "size": 1417603072
         }
        ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "25a9e97e50a2a6f5a1c7dc56-update.rpf.tmrpf",
+           "sha256": "25a9e97e50a2a6f5a1c7dc56997b6e2fbd6d5083c9340f1d0569cbf329674d7e",
+           "size": 1666406709,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "25a9e97e50a2a6f5a1c7dc56997b6e2fbd6d5083c9340f1d0569cbf329674d7e",
+         "size": 1666406709
+        }
+       ],
        "sha256": "6ff3cb05228a6eb4ddfe80388b0176d8eadab176bd0628eac64b5ef1ad41ecca",
        "size": 3417603072,
        "target": "update/update.rpf"
@@ -5349,6 +5439,21 @@
          "name": "739a2faecbb5bd38f9af6841-update.rpf.p02of02",
          "sha256": "41ac9ef37203f5dc251b6812afedec229903eb76b71831add7f06ff022ff41c6",
          "size": 1694411264
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "fad0e572c603f2380ca4b4ed-update.rpf.tmrpf",
+           "sha256": "fad0e572c603f2380ca4b4ed8ad4a49d2079cab451f525eec4929482d1dbda5f",
+           "size": 1672745672,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "fad0e572c603f2380ca4b4ed8ad4a49d2079cab451f525eec4929482d1dbda5f",
+         "size": 1672745672
         }
        ],
        "sha256": "739a2faecbb5bd38f9af6841f0f6b8b9dab12a8bc6586df8eaa54515e42009fb",
@@ -5443,6 +5548,21 @@
          "size": 1447463424
         }
        ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "a96f5c6c62d4c4126676e01c-update.rpf.tmrpf",
+           "sha256": "a96f5c6c62d4c4126676e01cf0748c8c982a335ec9cd1eb6d7bc1f975eadad86",
+           "size": 1672718325,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "a96f5c6c62d4c4126676e01cf0748c8c982a335ec9cd1eb6d7bc1f975eadad86",
+         "size": 1672718325
+        }
+       ],
        "sha256": "a1de6973b5d6846fd5a93e957d4cf73ae1429ed1cc51b6e099f3b3a59af21699",
        "size": 3447463424,
        "target": "update/update.rpf"
@@ -5487,6 +5607,21 @@
          "name": "83d1d489b3e8fb55769abab3-update.rpf.p02of02",
          "sha256": "3ec264792691578902242fe72e5f912f3e365ea2c5401ea992f785223f276b75",
          "size": 1447463424
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "f572bf34f95e9a7c1adf191c-update.rpf.tmrpf",
+           "sha256": "f572bf34f95e9a7c1adf191cc87943f792256fc8b78d1a7ffc517452e2fafdd8",
+           "size": 1672718274,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "f572bf34f95e9a7c1adf191cc87943f792256fc8b78d1a7ffc517452e2fafdd8",
+         "size": 1672718274
         }
        ],
        "sha256": "83d1d489b3e8fb55769abab3a18e078d94f85d401100494258372bba655cdbdf",
@@ -5535,6 +5670,21 @@
          "size": 1899328512
         }
        ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "17e92a7d61b605a0c986c592-update.rpf.tmrpf",
+           "sha256": "17e92a7d61b605a0c986c5924ecaaca25ce559ce0a5681ff9f21e78e5840bfa0",
+           "size": 1673925956,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "17e92a7d61b605a0c986c5924ecaaca25ce559ce0a5681ff9f21e78e5840bfa0",
+         "size": 1673925956
+        }
+       ],
        "sha256": "75577eaee0b8f5bc8effbe26628ccdce9729b750e93b9ffab070ec29afdab70c",
        "size": 3899328512,
        "target": "update/update.rpf"
@@ -5579,6 +5729,21 @@
          "name": "ce2ce1080448e790ee023989-update.rpf.p02of02",
          "sha256": "3f3ef601011b21afac90dfae7976e08f4055f671a749aa693cbc7d65ee2f07fe",
          "size": 1899124224
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "94daaf5f1d2e8d9d79fdb777-update.rpf.tmrpf",
+           "sha256": "94daaf5f1d2e8d9d79fdb77737bdc3ba4c3552eaa0387b045c6dbd50db990844",
+           "size": 1673952049,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "94daaf5f1d2e8d9d79fdb77737bdc3ba4c3552eaa0387b045c6dbd50db990844",
+         "size": 1673952049
         }
        ],
        "sha256": "ce2ce1080448e790ee023989397867a3396c9fe71d425936033f78bd7cb5d7c1",
@@ -7799,6 +7964,21 @@
          "size": 331749888
         }
        ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "d531365b1f6bbbd6e14e4a41-update.rpf.tmrpf",
+           "sha256": "d531365b1f6bbbd6e14e4a4178b4d881e19367cb7ede3217f9386c10c12520a2",
+           "size": 174691646,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "d531365b1f6bbbd6e14e4a4178b4d881e19367cb7ede3217f9386c10c12520a2",
+         "size": 174691646
+        }
+       ],
        "sha256": "f699dfe63aa90a67c9046d699e0663fff8ca4e2e11fcfde87ac6dd4211e1a49a",
        "size": 2331749888,
        "target": "update/update.rpf"
@@ -7920,6 +8100,21 @@
          "name": "a36da22d53c5ca443cfd8281-update.rpf.p02of02",
          "sha256": "353a79e0ef30012e3342093f4c6fdd10d2696b76a3af763afa36cc8e72f9b958",
          "size": 282880589
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "1f96787f7812ed04a8d9cce9-update.rpf.tmrpf",
+           "sha256": "1f96787f7812ed04a8d9cce9d74b42c739068bcf9e0e0c629f35d76c03034fae",
+           "size": 344470423,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "1f96787f7812ed04a8d9cce9d74b42c739068bcf9e0e0c629f35d76c03034fae",
+         "size": 344470423
         }
        ],
        "sha256": "a36da22d53c5ca443cfd8281adb50e6fdb745cb355c75d8e57a4b6d87febed6d",
@@ -8317,6 +8512,21 @@
          "size": 1381011456
         }
        ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "36ef8a5cbca96bf11bbc25c2-update.rpf.tmrpf",
+           "sha256": "36ef8a5cbca96bf11bbc25c278a99a67f58d13b213838b7f61393037c93cca78",
+           "size": 192225894,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "36ef8a5cbca96bf11bbc25c278a99a67f58d13b213838b7f61393037c93cca78",
+         "size": 192225894
+        }
+       ],
        "sha256": "529c33c17567caa4ace2e4f5caa040e9ad70a363b6e50f87e590fcd74fb34e5b",
        "size": 1381011456,
        "target": "update/update.rpf"
@@ -8703,6 +8913,21 @@
          "name": "19b8a8dc24c2dcc9f3b4c3ae-update.rpf",
          "sha256": "19b8a8dc24c2dcc9f3b4c3ae413d5f8bb25846937d2ed9ccb92d890a267c0864",
          "size": 1638713856
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "6a750cbf7284d78a45c0b79c-update.rpf.tmrpf",
+           "sha256": "6a750cbf7284d78a45c0b79cc74b4923c3d824e93f5c9284ca587336c2aef67a",
+           "size": 96581610,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "6a750cbf7284d78a45c0b79cc74b4923c3d824e93f5c9284ca587336c2aef67a",
+         "size": 96581610
         }
        ],
        "sha256": "19b8a8dc24c2dcc9f3b4c3ae413d5f8bb25846937d2ed9ccb92d890a267c0864",
@@ -11343,6 +11568,21 @@
          "size": 1696198144
         }
        ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "d47c8f27d85cb2510cb05abb-update.rpf.tmrpf",
+           "sha256": "d47c8f27d85cb2510cb05abb04fdbceec8cfa8fa49e0426541bd0ac7f634b88a",
+           "size": 240880982,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "d47c8f27d85cb2510cb05abb04fdbceec8cfa8fa49e0426541bd0ac7f634b88a",
+         "size": 240880982
+        }
+       ],
        "sha256": "cec9762fac77a113f69591faff2373738a926711e4cb55b94d8d1b509e07798f",
        "size": 1696198144,
        "target": "update/update.rpf"
@@ -11382,6 +11622,21 @@
          "name": "78a495336d11f15339e31ef2-update.rpf",
          "sha256": "78a495336d11f15339e31ef2fbd5265f43a9b3f69f297d245a7fcdd0a868c0a4",
          "size": 1696198144
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "502fa743289d04765912696c-update.rpf.tmrpf",
+           "sha256": "502fa743289d04765912696cd3bf08c5e1140052013951b3a7b6559e5099d319",
+           "size": 240881000,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "502fa743289d04765912696cd3bf08c5e1140052013951b3a7b6559e5099d319",
+         "size": 240881000
         }
        ],
        "sha256": "78a495336d11f15339e31ef2fbd5265f43a9b3f69f297d245a7fcdd0a868c0a4",
@@ -11499,6 +11754,21 @@
          "name": "90221b852aaff3c35e6d5eb6-update.rpf.p02of02",
          "sha256": "26cf21fee5b6d5dcc6700d2d4fc3eeac32721ce8cb2831f65ec01d86b170088d",
          "size": 904307200
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "be813efa5ca5f489a4ce5c47-update.rpf.tmrpf",
+           "sha256": "be813efa5ca5f489a4ce5c474aa407a74b625614043dd08c7b67d1e5dd7e911a",
+           "size": 304192173,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "be813efa5ca5f489a4ce5c474aa407a74b625614043dd08c7b67d1e5dd7e911a",
+         "size": 304192173
         }
        ],
        "sha256": "90221b852aaff3c35e6d5eb6771f87d6ff0742ddbff374907f1bdc03466a4868",
@@ -15652,6 +15922,21 @@
          "name": "4b574db06b63ce63cf31d844-update.rpf.p02of02",
          "sha256": "f274c1d48d22cbf0175262bbc6eb697222f593ae659cff18207f7d7b864d9473",
          "size": 1288527872
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "b2f9091d2039765d0e1d3d98-update.rpf.tmrpf",
+           "sha256": "b2f9091d2039765d0e1d3d985ae8bdcce496c7e9466f285d231598548a76b194",
+           "size": 753514412,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "b2f9091d2039765d0e1d3d985ae8bdcce496c7e9466f285d231598548a76b194",
+         "size": 753514412
         }
        ],
        "sha256": "4b574db06b63ce63cf31d8445a08880207d044a787e987a9b1fc9560b2acc47b",
@@ -21945,6 +22230,21 @@
          "size": 1043397120
         }
        ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "1ce1e9f3cdff2d9ea0dd616d-update.rpf.tmrpf",
+           "sha256": "1ce1e9f3cdff2d9ea0dd616d1231f901ea9bbc9d3cae8c8d4467717d12165250",
+           "size": 687430666,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "1ce1e9f3cdff2d9ea0dd616d1231f901ea9bbc9d3cae8c8d4467717d12165250",
+         "size": 687430666
+        }
+       ],
        "sha256": "f47fec41c26014c6cfa1ebc044d84501d8547bbc782f2867fa6d5df15b402395",
        "size": 3043397120,
        "target": "update/update.rpf"
@@ -22602,6 +22902,21 @@
          "size": 293434368
         }
        ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "5a51a2f52a0ec525cd4736d4-update.rpf.tmrpf",
+           "sha256": "5a51a2f52a0ec525cd4736d40744cc6499d76e72d1d0e5ad7b76647dab51692b",
+           "size": 712326832,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "5a51a2f52a0ec525cd4736d40744cc6499d76e72d1d0e5ad7b76647dab51692b",
+         "size": 712326832
+        }
+       ],
        "sha256": "fcd141606cced1c53767261a7891fffbb5714b804f7057373d6e78c6b9019423",
        "size": 4293434368,
        "target": "update/update.rpf"
@@ -22665,6 +22980,21 @@
          "name": "3d878000fc608378c876ad44-update.rpf.p02of02",
          "sha256": "321613360f358fb761c5c81eac3c6ae3be083a0baf5ab4a62b139d4bda8f4268",
          "size": 1045043712
+        }
+       ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "af5f616deb8bee4d79b07e98-update.rpf.tmrpf",
+           "sha256": "af5f616deb8bee4d79b07e98f2e93c56f9169ebc137f59fb0a02efa7f393b41b",
+           "size": 687362371,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "af5f616deb8bee4d79b07e98f2e93c56f9169ebc137f59fb0a02efa7f393b41b",
+         "size": 687362371
         }
        ],
        "sha256": "3d878000fc608378c876ad44ebfaffa4f539a91664314eeb971ddc97b7415301",
@@ -26384,5 +26714,5 @@
   }
  ],
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
- "signature": "WIccQ5mR0WauZva9MMtpf0rO3xKhsI2Gal3C4slzIMep0ZLTaa1N3ln7zp5NMRhNeY0ll2GuQDEIuL7OsEMtAw=="
+ "signature": "iERTOzHS3jgJ331rFa5VKZeTbX9D24eleAkySgY+bJ6GPI5syxwieRsvZ48vjC5rQ20ssoNI5x32XiUR+k0bDw=="
 }
