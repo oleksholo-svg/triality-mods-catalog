@@ -5502,6 +5502,21 @@
          "size": 1694411264
         }
        ],
+       "rpfPackages": [
+        {
+         "format": "TMRPF1",
+         "parts": [
+          {
+           "name": "e5d5ddc72963bc500d678278-update.rpf.tmrpf",
+           "sha256": "e5d5ddc72963bc500d67827818c4ac48b24dc9e0bb6d460d79adb594df38cc6f",
+           "size": 1672745621,
+           "tag": "mods-2"
+          }
+         ],
+         "sha256": "e5d5ddc72963bc500d67827818c4ac48b24dc9e0bb6d460d79adb594df38cc6f",
+         "size": 1672745621
+        }
+       ],
        "sha256": "742fbf9dc824dd6d76609a145894094a2714d2a452d4ce48e3da954ebc79cec6",
        "size": 3694411264,
        "target": "update/update.rpf"
@@ -26714,5 +26729,5 @@
   }
  ],
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
- "signature": "iERTOzHS3jgJ331rFa5VKZeTbX9D24eleAkySgY+bJ6GPI5syxwieRsvZ48vjC5rQ20ssoNI5x32XiUR+k0bDw=="
+ "signature": "bUjiuEscYSd7hZmzzp/vLVnMRsiSUt9ctiAR7ZYXRrbQ9ntn6CoNjteLx1wRmKXQx3QPkpVX5XBOFN5qZGPgCg=="
 }
