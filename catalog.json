@@ -2,7 +2,7 @@
  "assetBase": "https://mods.trialityfamq.com/mods/",
  "assetRoot": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/",
  "format": 1,
- "generatedAt": "2026-12-29T04:33:30.203Z",
+ "generatedAt": "2027-01-02T06:48:11.639Z",
  "mods": [
   {
    "audio": [],
@@ -13191,11 +13191,11 @@
      "size": 219024
     },
     {
-     "file": "7cd5ac55d05b02d64b240a37-w_ar_specialcarbine.glb",
+     "file": "6d1e3a276e0f0867e3ad7bc3-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
-     "shot": "shots/ghost-killa/w_ar_specialcarbine.webp?v=28b31fd745",
+     "shot": "shots/ghost-killa/w_ar_specialcarbine.webp?v=478ac2e1cb",
      "shotKind": "3d",
-     "size": 839908
+     "size": 367116
     },
     {
      "file": "d94fb6247a20d7d0addf364e-w_pi_revolver.glb",
@@ -13205,11 +13205,11 @@
      "size": 506316
     },
     {
-     "file": "8ec1ede0a29836b6bb4975a7-w_sb_minismg.glb",
+     "file": "274d4bcd4146eaa9e780b64a-w_sb_minismg.glb",
      "name": "Mini SMG",
-     "shot": "shots/ghost-killa/w_sb_minismg.webp?v=0cd3f50924",
+     "shot": "shots/ghost-killa/w_sb_minismg.webp?v=102363805b",
      "shotKind": "3d",
-     "size": 600948
+     "size": 127992
     }
    ],
    "name": "Ghost Killa",
@@ -27104,5 +27104,5 @@
   }
  ],
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
- "signature": "FE9gxedLioZpGyLJBV8Y9qi08uFeSSt98LYJJ4UrnlULtF/1k1kN4t6Zmz995/vnv+wyb3Xp3H4j3Q4mir5RDw=="
+ "signature": "J2MjyIE8HFHdCb5qTUk+XyK9LoVJRvkxELrCmRA9zlZqg8QZ+ymI8G4sgYUWS9VBL0DnYks5fby+y/27SxJSCQ=="
 }
