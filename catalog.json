@@ -2,7 +2,7 @@
  "assetBase": "https://mods.trialityfamq.com/mods/",
  "assetRoot": "https://github.com/oleksholo-svg/triality-mods-catalog/releases/download/",
  "format": 1,
- "generatedAt": "2027-01-02T06:48:11.639Z",
+ "generatedAt": "2027-01-02T08:07:48.536Z",
  "mods": [
   {
    "audio": [],
@@ -13488,32 +13488,32 @@
      "size": 75972
     },
     {
-     "file": "9eaa17927215d1f7cef3f8e3-w_ar_carbineriflemk2.glb",
+     "file": "5060fc8c8fa21582889e9871-w_ar_carbineriflemk2.glb",
      "name": "Carbine Rifle Mk II",
-     "shot": "shots/glow-x-ray/w_ar_carbineriflemk2.webp?v=da0766bdce",
+     "shot": "shots/glow-x-ray/w_ar_carbineriflemk2.webp?v=ccaf338cab",
      "shotKind": "3d",
-     "size": 1495452
+     "size": 1453084
     },
     {
-     "file": "99dd9b87b23b83e0a97d596e-w_ar_heavyrifleh.glb",
+     "file": "2fd8ef0c05a8538c0216544a-w_ar_heavyrifleh.glb",
      "name": "Heavy Rifle",
-     "shot": "shots/glow-x-ray/w_ar_heavyrifleh.webp?v=28a4ccfa49",
+     "shot": "shots/glow-x-ray/w_ar_heavyrifleh.webp?v=0ed7e7e121",
      "shotKind": "3d",
-     "size": 1717176
+     "size": 1698824
     },
     {
-     "file": "47202d345609fe6c499bec63-w_ar_musket.glb",
+     "file": "e7e4af12367cacac9306acfe-w_ar_musket.glb",
      "name": "Musket",
-     "shot": "shots/glow-x-ray/w_ar_musket.webp?v=2024280163",
+     "shot": "shots/glow-x-ray/w_ar_musket.webp?v=00b1762e13",
      "shotKind": "3d",
-     "size": 224788
+     "size": 243284
     },
     {
-     "file": "f1445d9483637922ce96da7e-w_ar_specialcarbine.glb",
+     "file": "d19f25d1a3737e295f51bd88-w_ar_specialcarbine.glb",
      "name": "Special Carbine",
-     "shot": "shots/glow-x-ray/w_ar_specialcarbine.webp?v=dfff91970e",
+     "shot": "shots/glow-x-ray/w_ar_specialcarbine.webp?v=830496befb",
      "shotKind": "3d",
-     "size": 493284
+     "size": 472012
     },
     {
      "file": "230e28055d139679b937593a-w_pi_appistol.glb",
@@ -13530,11 +13530,11 @@
      "size": 28308
     },
     {
-     "file": "8e6ae480444254132089e3ad-w_pi_revolver.glb",
+     "file": "903c45e0ee624974c53cafa9-w_pi_revolver.glb",
      "name": "Heavy Revolver",
-     "shot": "shots/glow-x-ray/w_pi_revolver.webp?v=46db5c1ff4",
+     "shot": "shots/glow-x-ray/w_pi_revolver.webp?v=abd6d4200c",
      "shotKind": "3d",
-     "size": 589620
+     "size": 554428
     },
     {
      "file": "d5aa7e894a3047377c9bdac7-w_sb_compactsmg.glb",
@@ -13544,11 +13544,11 @@
      "size": 80280
     },
     {
-     "file": "515282bb9078494810d32e63-w_sg_heavyshotgun.glb",
+     "file": "9d9c11744f060044a1f31b10-w_sg_heavyshotgun.glb",
      "name": "Heavy Shotgun",
-     "shot": "shots/glow-x-ray/w_sg_heavyshotgun.webp?v=70d9516790",
+     "shot": "shots/glow-x-ray/w_sg_heavyshotgun.webp?v=e2e0713c50",
      "shotKind": "3d",
-     "size": 829808
+     "size": 811768
     },
     {
      "file": "83be2cb2d6ad10ba135e0e9b-w_sr_heavysniper.glb",
@@ -13570,13 +13570,6 @@
      "shot": "shots/glow-x-ray/w_sr_marksmanriflemk2.webp?v=1cab1bd5db",
      "shotKind": "3d",
      "size": 169832
-    },
-    {
-     "file": "ec600a7acb1531f3f5b5989a-w_sr_mr_mk2_barrel_1.glb",
-     "name": "Mr Mk2 Barrel 1",
-     "shot": "shots/glow-x-ray/w_sr_mr_mk2_barrel_1.webp?v=e38a877625",
-     "shotKind": "3d",
-     "size": 74464
     },
     {
      "file": "e9dd5aa1f05ef237447f9539-w_sr_precisionrifle_reh.glb",
@@ -27104,5 +27097,5 @@
   }
  ],
  "rawBase": "https://raw.githubusercontent.com/oleksholo-svg/triality-mods-catalog/main/",
- "signature": "J2MjyIE8HFHdCb5qTUk+XyK9LoVJRvkxELrCmRA9zlZqg8QZ+ymI8G4sgYUWS9VBL0DnYks5fby+y/27SxJSCQ=="
+ "signature": "IyPsYMLvWGz/mPv5gHss0970xkrMmXhwDL3h1ONxrf8aFyEUbFy53FZ91Vs/UHeukE+ZcijSzIp4Qz/HrO5FCg=="
 }
